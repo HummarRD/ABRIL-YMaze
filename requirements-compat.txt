@@ -1,0 +1,10 @@
+# Compatible versions (fallback when the exact versions of requirements.txt have no wheels for the installed Python).
+# The measurements do not depend on these versions.
+opencv-python-headless>=4.10
+numpy>=1.26
+pandas>=2.2
+openpyxl>=3.1
+matplotlib>=3.8
+pillow>=10
+reportlab>=4.0
+av>=12

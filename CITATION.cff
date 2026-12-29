@@ -1,0 +1,113 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "ABRIL-YMaze: automated spontaneous-alternation analysis for the mouse Y-maze"
+abstract: >-
+  Frozen, stand-alone release of the Y-maze module of ABRIL (Animal Behavior
+  Real-time Intelligent Lab-tracker). It detects the maze and the mouse in each
+  video, scores arm entries with a body-size-scaled centroid criterion
+  (whole body excluding the tail inside the arm, equivalent to the four-paws
+  rule), and reports spontaneous alternation, turn-bias measures and locomotion.
+type: software
+authors:
+  - family-names: "Martínez-Orozco"
+    given-names: "Humberto"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/HummarRD/ABRIL-YMaze"
+keywords:
+  - Y-maze
+  - spontaneous alternation
+  - behavioral tracking
+  - mouse
+  - working memory
+references:
+  - type: article
+    authors: [{family-names: "Wall", given-names: "Philip M."}, {family-names: "Messier", given-names: "Claude"}]
+    title: "Infralimbic kappa opioid and muscarinic M1 receptor interactions in the concurrent modulation of anxiety and memory"
+    journal: "Psychopharmacology"
+    volume: 160
+    start: 233
+    end: 244
+    year: 2002
+    doi: "10.1007/s00213-001-0979-9"
+  - type: article
+    authors: [{family-names: "Wall", given-names: "Philip M."}, {family-names: "Messier", given-names: "Claude"}]
+    title: "Concurrent modulation of anxiety and memory"
+    journal: "Behavioural Brain Research"
+    volume: 109
+    start: 229
+    end: 241
+    year: 2000
+    doi: "10.1016/S0166-4328(99)00177-1"
+  - type: article
+    authors: [{family-names: "Kraeuter", given-names: "Ann-Katrin"}, {family-names: "Guest", given-names: "Paul C."}, {family-names: "Sarnyai", given-names: "Zoltán"}]
+    title: "The Y-maze for assessment of spatial working and reference memory in mice"
+    journal: "Methods in Molecular Biology"
+    volume: 1916
+    start: 105
+    end: 111
+    year: 2019
+    doi: "10.1007/978-1-4939-8994-2_10"
+  - type: article
+    authors: [{family-names: "Prieur", given-names: "Emily A. K."}, {family-names: "Jadavji", given-names: "Nafisa M."}]
+    title: "Assessing spatial working memory using the spontaneous alternation Y-maze test in aged male mice"
+    journal: "Bio-protocol"
+    volume: 9
+    issue: 3
+    start: "e3162"
+    year: 2019
+    doi: "10.21769/BioProtoc.3162"
+  - type: article
+    authors: [{family-names: "Bak", given-names: "Jia"}, {family-names: "Pyeon", given-names: "Hae-In"}, {family-names: "Seok", given-names: "Jin-I"}, {family-names: "Choi", given-names: "Yun-Sik"}]
+    title: "Effect of rotation preference on spontaneous alternation behavior on Y maze and introduction of a new analytical method, entropy of spontaneous alternation"
+    journal: "Behavioural Brain Research"
+    volume: 320
+    start: 219
+    end: 224
+    year: 2017
+    doi: "10.1016/j.bbr.2016.12.011"
+  - type: article
+    authors: [{family-names: "Cohen", given-names: "Jacob"}]
+    title: "A coefficient of agreement for nominal scales"
+    journal: "Educational and Psychological Measurement"
+    volume: 20
+    start: 37
+    end: 46
+    year: 1960
+    doi: "10.1177/001316446002000104"
+  - type: article
+    authors: [{family-names: "Lazic", given-names: "Stanley E."}]
+    title: "The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?"
+    journal: "BMC Neuroscience"
+    volume: 11
+    start: 5
+    year: 2010
+    doi: "10.1186/1471-2202-11-5"
+  - type: article
+    authors: [{family-names: "Dember", given-names: "William N."}, {family-names: "Fowler", given-names: "Harry"}]
+    title: "Spontaneous alternation behavior"
+    journal: "Psychological Bulletin"
+    volume: 55
+    start: 412
+    end: 428
+    year: 1958
+    doi: "10.1037/h0045446"
+  - type: article
+    authors: [{family-names: "Lalonde", given-names: "Robert"}]
+    title: "The neurobiological basis of spontaneous alternation"
+    journal: "Neuroscience & Biobehavioral Reviews"
+    volume: 26
+    start: 91
+    end: 104
+    year: 2002
+    doi: "10.1016/S0149-7634(01)00041-0"
+  - type: article
+    authors: [{family-names: "Hughes", given-names: "Robert N."}]
+    title: "The value of spontaneous alternation behavior (SAB) as a test of retention in pharmacological investigations of memory"
+    journal: "Neuroscience & Biobehavioral Reviews"
+    volume: 28
+    start: 497
+    end: 505
+    year: 2004
+    doi: "10.1016/j.neubiorev.2004.06.006"

@@ -1,0 +1,9 @@
+# Versiones con las que se probó ABRIL-YMaze 1.0.0 (Python 3.12)
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+av==19.1.0
+pandas==3.1.2
+openpyxl==3.1.5
+matplotlib==3.11.2
+pillow==13.0.0
+reportlab==5.2.0

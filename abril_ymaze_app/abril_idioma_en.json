@@ -1,0 +1,2031 @@
+{
+ "_": "ABRIL-YMaze English catalogue. exact: whole Spanish text -> English; plantillas: [Spanish template, English template] with {0}, {1}... slots.",
+ "exact": {
+  "\n\nLos reportes (Excel, gráficos, mapas e informes) se generan solo cuando los pida en «Reportes». ¿Ir a «Reportes»?": "\n\nThe reports (Excel, figures, maps and reports) are generated only when you ask for them in «Reports». Go to «Reports»?",
+  "\n\n¿Cargar estos resultados en la pestaña «Análisis de resultados» para asignar grupos y generar informes, mapas de calor y trayectorias?": "\n\nLoad these results in the «Results analysis» tab to assign groups and generate reports, heat maps and trajectories?",
+  "\n\n¿Continuar de todos modos?": "\n\nContinue anyway?",
+  "\n\n¿Validar de todos modos?": "\n\nValidate anyway?",
+  "  (fin de ventana)": "  (end of window)",
+  "  Adquisición (aprendizaje)  ": "  Acquisition (learning)  ",
+  "  Análisis de resultados  ": "  Results analysis  ",
+  "  Avance del entrenamiento  ": "  Training progress  ",
+  "  Laberinto en Y  ": "  Y-maze  ",
+  "  Los reportes (Excel, gráficos, mapas e informes) se generan solo cuando los pida en «Reportes». ¿Ir a «Reportes»?": "  The reports (Excel, figures, maps and reports) are generated only when you ask for them in «Reports». Go to «Reports»?",
+  "  Reportes  ": "  Reports  ",
+  "  cualquier resolución, cambios de luz y sombras), revisada en «Detección y validación».": "  any resolution, changes of light and shadows), checked in «Detection and validation».",
+  "  de cada animal (pD² + pI²), prueba de permutación e índice IACG.": "  turn bias (pR² + pL²), permutation test and IACG index.",
+  "  escala calibrada en cada video con el largo del brazo.": "  scale calibrated in each video from the arm length.",
+  "  ·  clic en un encabezado = filtrar esa columna": "  ·  click a heading = filter that column",
+  "  ·  esta muestra ya estaba validada": "  ·  this sample was already validated",
+  "  ¿Cargar estos resultados en la pestaña «Análisis de resultados» para asignar grupos y generar informes, mapas de calor y trayectorias?": "  Load these results in the «Results analysis» tab to assign groups and generate reports, heat maps and trajectories?",
+  "  ¿Continuar de todos modos?": "  Continue anyway?",
+  "  ¿Validar de todos modos?": "  Validate anyway?",
+  " (adquisición)": " (acquisition)",
+  " (cuadrilátero cruzado o no convexo).": " (crossed or non-convex quadrilateral).",
+  " (propuestos como vacíos; verifique).": " (proposed as empty; check).",
+  " + reajuste con la ocupación del ratón": " + readjusted with the mouse occupancy",
+  " 1. Videos del laberinto en Y (un animal por video; se buscan subcarpetas) ": " 1. Y-maze videos (one animal per video; subfolders are searched) ",
+  " 2. Aparato, procesamiento y duración ": " 2. Apparatus, processing and duration ",
+  " 3. Análisis y progreso ": " 3. Analysis and progress ",
+  " Al arrastrar ": " When dragging ",
+  " Análisis realizados (marque los animales o pruebas) ": " Analyses done (tick the animals or tests) ",
+  " Análisis realizados (marque los sujetos o ensayos) ": " Analyses done (tick the subjects or trials) ",
+  " Aparato detectado en la muestra seleccionada ": " Apparatus detected in the selected sample ",
+  " El video ya estaba analizado: se marcó para volver a analizarse.": " The video had already been analysed: it was marked to be analysed again.",
+  " Muestras (casilla o barra espaciadora = marcar · clic o flechas = moverse · Enter = guardar) ": " Samples (box or space bar = tick · click or arrows = move · Enter = save) ",
+  " Pisos desde los bordes ": " Floors from the edges ",
+  " Progreso ": " Progress ",
+  " Prueba conductual (haga clic en una) ": " Behavioural test (click one) ",
+  " Reporte global (tabla dinámica) ": " Global report (pivot table) ",
+  " Reportes individuales (una carpeta por animal) ": " Individual reports (one folder per animal) ",
+  " Sesiones recientes ": " Recent sessions ",
+  " Sin ratón detectado en: ": " No mouse detected in: ",
+  " Sujetos experimentales de esta muestra ": " Experimental subjects of this sample ",
+  " Vista del análisis ": " Analysis view ",
+  " azar (2/9)": " chance (2/9)",
+  " cortado(s) por el borde del video": " cut by the edge of the video",
+  " detectados por color": " detected by colour",
+  " por brazo": " by arm",
+  " · % de animales (n = pruebas)": " · % of animals (n = tests)",
+  " · curso de la prueba": " · course of the test",
+  " · instantánea, trayectoria y mapas de calor": " · snapshot, trajectory and heat maps",
+  " — AJUSTADOS A MANO en ": " — ADJUSTED BY HAND in ",
+  "% alternancia": "% alternation",
+  "% cuerpo al entrar (mediana)": "% body at entry (median)",
+  "% de alternancia": "% alternation",
+  "% de alternancia (SAP) observado": "Observed % alternation (SAP)",
+  "% de alternancia en el minuto N de la prueba.": "% alternation in minute N of the test.",
+  "% de alternancia espontánea": "% spontaneous alternation",
+  "% de animales (n = ensayos)": "% of animals (n = trials)",
+  "% de animales (n = pruebas)": "% of animals (n = tests)",
+  "% de ensayos": "% of trials",
+  "% de giros a la derecha (sesgo de giro)": "% right turns (turn bias)",
+  "% de interrupciones seguidas inmediatamente por una alternancia (error aislado).": "% of interruptions followed immediately by an alternation (isolated error).",
+  "% de las tripletas": "% of the triplets",
+  "% de las tripletas (media de los animales)": "% of triplets (mean of the animals)",
+  "% de pruebas": "% of tests",
+  "% de pruebas de cada categoría según la organización de la tabla dinámica.": "% of tests in each category according to the pivot-table layout.",
+  "% de tripletas (media del grupo)": "% of triplets (group mean)",
+  "% de tripletas SAP, AAR y SAR en cada prueba del animal.": "% of SAP, AAR and SAR triplets in each test of the animal.",
+  "% del cuerpo": "% of the body",
+  "% del cuerpo dentro al entrar": "% of the body inside at entry",
+  "% del cuerpo dentro del brazo al entrar (mediana)": "% of the body inside the arm at entry (median)",
+  "% del cuerpo en el brazo": "% of the body in the arm",
+  "% del tiempo inmóvil": "% of time immobile",
+  "% del tiempo por celda de 0.25 cm²": "% of time per 0.25 cm² cell",
+  "% del tiempo por celda de 0.25 cm² (media de los animales)": "% of time per 0.25 cm² cell (mean of the animals)",
+  "% del tiempo por celda de 0.5 × 0.5 cm": "% of time per 0.5 × 0.5 cm cell",
+  "% giros a la derecha": "% right turns",
+  "(480 s = 8 min)": "(480 s = 8 min)",
+  "(adquisición)": "(acquisition)",
+  "(analice los videos en la pestaña de la fase)": "(analyse the videos in the phase's tab)",
+  "(analice los videos en «Videos y análisis»)": "(analyse the videos in «Videos and analysis»)",
+  "(cuadrilátero cruzado o no convexo).": "(crossed or non-convex quadrilateral).",
+  "(fin de ventana)": "(end of window)",
+  "(libre)": "(free)",
+  "(propuestos como vacíos; verifique).": "(proposed as empty; check).",
+  "(sin ejemplo)": "(no example)",
+  "(vacío = resultados_ABRIL en la carpeta analizada)": "(empty = resultados_ABRIL in the analysed folder)",
+  "(vacío)": "(empty)",
+  "(«＋ Añadir dato…») y vuelva a generar la plantilla.": "(«＋ Add field…») and generate the template again.",
+  "): video no analizado, revise la imagen _aparato_no_detectado.png en la carpeta qc": "): video not analysed, check the image _aparato_no_detectado.png in the qc folder",
+  "+ reajuste con la ocupación del ratón": "+ readjusted with the mouse occupancy",
+  "0 videos": "0 videos",
+  "1. Videos": "1. Videos",
+  "1. Videos del laberinto en Y (un animal por video; se buscan subcarpetas)": "1. Y-maze videos (one animal per video; subfolders are searched)",
+  "2. Aparato, procesamiento y duración": "2. Apparatus, processing and duration",
+  "3. Análisis y progreso": "3. Analysis and progress",
+  ": sin datos": ": no data",
+  ": video no analizado": ": video not analysed",
+  "A, B, C y centro con el mismo criterio de las entradas (cuerpo completo sin la cola dentro del brazo, ≈ cuatro patas).": "A, B, C and centre with the same criterion as the entries (whole body without the tail inside the arm, ≈ four paws).",
+  "A. Instantánea": "A. Snapshot",
+  "A. Zona ocupada y entradas (letra = brazo; ▼ = tripleta que cierra: SAP, AAR o SAR)": "A. Occupied zone and entries (letter = arm; ▼ = triplet it closes: SAP, AAR or SAR)",
+  "A: fotograma del video con el aparato (zonas de los brazos desde el lado del triángulo central) y los puntos del cuerpo. B: trayectoria del centro del cuerpo en el laberinto normalizado (color = tiempo; ● inicio, ■ fin). C y D: mapas de calor del centro del cuerpo y de la nariz (azul oscuro = nada → rojo = máximo).": "A: video frame with the apparatus (arm zones from the side of the central triangle) and the body points. B: trajectory of the body centre on the normalised maze (colour = time; ● start, ■ end). C and D: heat maps of the body centre and of the nose (dark blue = none → red = maximum).",
+  "A: zona ocupada y cada entrada con la tripleta que cierra. B: alternancia acumulada. C: % del cuerpo (sin la cola) dentro de cada brazo. D: distancia por minuto.": "A: occupied zone and each entry with the triplet it closes. B: cumulative alternation. C: % of the body (without the tail) inside each arm. D: distance per minute.",
+  "AAR": "AAR",
+  "AAR regreso al brazo alterno": "AAR alternate arm return",
+  "AAR regreso al brazo alterno (%": "AAR alternate arm return (%)",
+  "AAR · regreso al brazo alterno": "AAR · alternate arm return",
+  "AAR: regreso al brazo alterno (%)": "AAR: alternate arm return (%)",
+  "AAR_n": "AAR_n",
+  "ABRIL · Ajustar el aparato (laberinto en Y) —": "ABRIL · Adjust the apparatus (Y-maze) —",
+  "ABRIL · Ajustar el aparato (laberinto en Y) — ": "ABRIL · Adjust the apparatus (Y-maze) — ",
+  "ABRIL · Laberinto en Y — alternancia espontánea": "ABRIL · Y-maze — spontaneous alternation",
+  "ABRIL · Parámetros avanzados": "ABRIL · Advanced parameters",
+  "ABRIL · Sesiones de trabajo": "ABRIL · Work sessions",
+  "ABRIL · laberinto en Y ·": "ABRIL · Y-maze ·",
+  "ABRIL · laberinto en Y · ": "ABRIL · Y-maze · ",
+  "ABRIL · laberinto en Y · reporte global": "ABRIL · Y-maze · global report",
+  "ABRIL-YMaze · Ajustar el aparato (laberinto en Y) —": "ABRIL-YMaze · Adjust the apparatus (Y-maze) —",
+  "ABRIL-YMaze · Ajustar el aparato (laberinto en Y) — ": "ABRIL-YMaze · Adjust the apparatus (Y-maze) — ",
+  "ABRIL-YMaze · Generando reportes": "ABRIL-YMaze · Generating reports",
+  "ABRIL-YMaze · Laberinto en Y — alternancia espontánea": "ABRIL-YMaze · Y-maze — spontaneous alternation",
+  "ABRIL-YMaze · Parámetros avanzados": "ABRIL-YMaze · Advanced parameters",
+  "ABRIL-YMaze · Sesiones de trabajo": "ABRIL-YMaze · Work sessions",
+  "ABRIL-YMaze · laberinto en Y ·": "ABRIL-YMaze · Y-maze ·",
+  "ABRIL-YMaze · laberinto en Y · ": "ABRIL-YMaze · Y-maze · ",
+  "ABRIL-YMaze · laberinto en Y · reporte global": "ABRIL-YMaze · Y-maze · global report",
+  "Abrir carpeta": "Open folder",
+  "Abrir carpeta de reportes": "Open reports folder",
+  "Abrir la seleccionada": "Open the selected one",
+  "Abrir sesión de ABRIL": "Open ABRIL session",
+  "Abrir sesión…": "Open session…",
+  "Aceptar": "OK",
+  "Acerca de ABRIL": "About ABRIL",
+  "Acerca de ABRIL-YMaze": "About ABRIL-YMaze",
+  "Actualizar": "Refresh",
+  "Adquisición (aprendizaje)": "Acquisition (learning)",
+  "Agregar carpetas…": "Add folders…",
+  "Agregar videos…": "Add videos…",
+  "Agregue al menos una carpeta o video.": "Add at least one folder or video.",
+  "Agregue primero videos a la sesión.": "First add videos to the session.",
+  "Agregue videos a la sesión.": "Add videos to the session.",
+  "Ajustar aparato a las muestras marcadas": "Apply this apparatus to the ticked samples",
+  "Ajustar aparato de esta muestra…": "Adjust this sample's apparatus…",
+  "Ajuste mínimo aceptable del aparato": "Minimum acceptable apparatus fit",
+  "Al arrastrar": "When dragging",
+  "Alternancia espontánea": "Spontaneous alternation",
+  "Alternancia espontánea\nun ratón por video": "Spontaneous alternation\none mouse per video",
+  "Alternancia espontánea un ratón por video": "Spontaneous alternation one mouse per video",
+  "Alternancia espontánea, uso de los brazos, locomoción y postura.": "Spontaneous alternation, arm use, locomotion and posture.",
+  "Alternancia espontánea: tres entradas consecutivas a tres brazos distintos (p. ej. A-B-C), contadas en tripletas solapadas. % de alternancia = SAP / (entradas totales − 2) × 100 (Wall y Messier, 2000, 2002; Kraeuter et al., 2019). Azar: 22.2 % (2/9) si cada entrada eligiera al azar entre los tres brazos (6 de las 27 tripletas posibles) y 50 % si el animal nunca reentra al mismo brazo; ambos valores son una derivación propia.": "Spontaneous alternation: three consecutive entries into three different arms (e.g. A-B-C), counted on overlapping triplets. % alternation = SAP / (total entries − 2) × 100 (Wall and Messier, 2000, 2002; Kraeuter et al., 2019). Chance: 22.2 % (2/9) if each entry chose at random among the three arms (6 of the 27 possible triplets) and 50 % if the animal never re-enters the same arm; both values are our own derivation.",
+  "Alternancia espontánea: tres entradas consecutivas a tres brazos distintos (p. ej. A-B-C).": "Spontaneous alternation: three consecutive entries into three different arms (e.g. A-B-C).",
+  "Alternancia observada frente a la esperada por el sesgo de giro": "Observed alternation against that expected from the turn bias",
+  "Alternancia observada frente a la esperada por el sesgo de giro de cada prueba: por encima de la diagonal, el animal alterna más de lo que explica su sesgo (memoria de trabajo).": "Observed alternation against that expected from the turn bias of each test: above the diagonal, the animal alternates more than its bias explains (working memory).",
+  "Alternancia observada frente a la esperada por el sesgo de giro de cada prueba: por encima de la diagonal, el animal alterna más de lo que explica su sesgo (memoria de trabajo).  (clic en la imagen para ampliar)": "Observed alternation against that expected from the turn bias of each test: above the diagonal, the animal alternates more than its bias explains (working memory).  (click the image to enlarge)",
+  "Alternancia que tendría el animal si eligiera cada giro solo según su sesgo derecha/izquierda, sin recordar el brazo anterior: pD² + pI². (SAP ocurre cuando dos giros seguidos son iguales.)": "Alternation the animal would show if it chose each turn only from its right/left bias, without remembering the previous arm: pR² + pL². (SAP happens when two consecutive turns are the same.)",
+  "Alternancia sobre el sesgo de giro (pp)": "Alternation above the turn bias (pp)",
+  "Alternancia sobre la esperada por el sesgo de giro (pp)": "Alternation above that expected from the turn bias (pp)",
+  "Alternancia y sesgo de giro": "Alternation and turn bias",
+  "Alternancia y sesgo de giro por prueba": "Alternation and turn bias per test",
+  "Alternancia, entradas y distancia en cada minuto de la prueba: media y dispersión de cada grupo.": "Alternation, entries and distance in each minute of the test: mean and spread of each group.",
+  "Alternancia, entradas y distancia en cada minuto de la prueba: media y dispersión de cada grupo.  (clic en la imagen para ampliar)": "Alternation, entries and distance in each minute of the test: mean and spread of each group.  (click the image to enlarge)",
+  "Alternancia, entradas y distancia en cada minuto, una línea por prueba del animal.": "Alternation, entries and distance in each minute, one line per test of the animal.",
+  "Alternancia, entradas y distancia en cada minuto, una línea por prueba del animal.  (clic en la imagen para ampliar)": "Alternation, entries and distance in each minute, one line per test of the animal.  (click the image to enlarge)",
+  "Alternancia, entradas y distancia en cada prueba del animal (línea discontinua: azar, 22.2 %).": "Alternation, entries and distance in each test of the animal (dashed line: chance, 22.2 %).",
+  "Alternancia, entradas y distancia en cada prueba del animal, en orden cronológico (línea discontinua: azar, 22.2 %).": "Alternation, entries and distance in each test of the animal, in chronological order (dashed line: chance, 22.2 %).",
+  "Alternancia, entradas y distancia en cada prueba del animal, en orden cronológico (requiere dos o más pruebas).": "Alternation, entries and distance in each test of the animal, in chronological order (needs two or more tests).",
+  "Alternancia, entradas y distancia en cada prueba del animal, en orden cronológico (requiere dos o más pruebas).  (clic en la imagen para ampliar)": "Alternation, entries and distance in each test of the animal, in chronological order (needs two or more tests).  (click the image to enlarge)",
+  "Alternancia, entradas y distancia por minuto": "Alternation, entries and distance per minute",
+  "Alternancia. % de alternancia = tripletas de entradas consecutivas a tres brazos distintos / (entradas − 2) × 100 (Dember y Fowler, 1958; Lalonde, 2002; Hughes, 2004); el azar es 2/9 = 22.2 % si el animal elige al azar entre los tres brazos y 50 % si evita reentrar al mismo brazo. El IACG corrige la alternancia por el sesgo de giro del animal (Bak et al., 2017; normalización tipo kappa, Cohen, 1960).": "Alternation. % alternation = triplets of consecutive entries into three different arms / (entries − 2) × 100 (Dember and Fowler, 1958; Lalonde, 2002; Hughes, 2004); chance is 2/9 = 22.2 % if the animal chooses at random among the three arms and 50 % if it avoids re-entering the same arm. The IACG corrects the alternation for the animal's turn bias (Bak et al., 2017; kappa-type normalisation, Cohen, 1960).",
+  "Alternancia. %% de alternancia = tripletas de entradas consecutivas a tres brazos distintos / (entradas − 2) × 100 (Dember y Fowler, 1958; Lalonde, 2002; Hughes, 2004); el azar es 2/9 = 22.2 %% si el animal elige al azar entre los tres brazos y 50 %% si evita reentrar al mismo brazo. El IACG corrige la alternancia por el sesgo de giro del animal (Bak et al., 2017; normalización tipo kappa, Cohen, 1960).": "Alternation. %% alternation = triplets of consecutive entries into three different arms / (entries − 2) × 100 (Dember and Fowler, 1958; Lalonde, 2002; Hughes, 2004); chance is 2/9 = 22.2 %% if the animal chooses at random among the three arms and 50 %% if it avoids re-entering the same arm. The IACG corrects the alternation for the animal's turn bias (Bak et al., 2017; kappa-type normalisation, Cohen, 1960).",
+  "Alternancias (tripletas ABC)": "Alternations (ABC triplets)",
+  "Amarillo: borde superior de las paredes. Verde: piso usado para medir.\nArrastre una esquina para moverla (flechas: 1 px; Mayús: 5 px). Ctrl+Z deshace.": "Yellow: top edge of the walls. Green: floor used for measuring.\nDrag a corner to move it (arrows: 1 px; Shift: 5 px). Ctrl+Z undoes.",
+  "Amarillo: borde superior de las paredes. Verde: piso usado para medir. Arrastre una esquina para moverla (flechas: 1 px; Mayús: 5 px). Ctrl+Z deshace.": "Yellow: top edge of the walls. Green: floor used for measuring. Drag a corner to move it (arrows: 1 px; Shift: 5 px). Ctrl+Z undoes.",
+  "Analizando": "Analysing",
+  "Analizando…": "Analysing…",
+  "Analizar (s) desde la colocación del ratón:": "Analyse (s) from when the mouse is placed:",
+  "Analizar 1 de cada": "Analyse 1 of every",
+  "Analizar 1 de cada N fotogramas": "Analyse 1 of every N frames",
+  "Analizar solo los videos pendientes de la sesión": "Analyse only the session's pending videos",
+  "Analizar ▸": "Analyse ▸",
+  "Ancho del corredor (cm):": "Corridor width (cm):",
+  "Animal": "Animal",
+  "Animal / prueba": "Animal / test",
+  "Animales": "Animals",
+  "Animales incluidos por grupo.": "Animals included per group.",
+  "Antes de analizar se verifica que la Y detectada sea completa y homogénea (tres brazos definidos, del mismo ancho y coherentes con la Y ajustada). Si no lo es, el video NO se analiza y se guarda la imagen qc/&lt;video&gt;_aparato_no_detectado.png para revisarla.": "Before the analysis, the detected Y is checked to be complete and even (three defined arms, of the same width and consistent with the fitted Y). If it is not, the video is NOT analysed and the image qc/&lt;video&gt;_aparato_no_detectado.png is saved for review.",
+  "Antes de analizar se verifica que la Y detectada sea completa y homogénea (tres brazos definidos, del mismo ancho y coherentes con la Y ajustada). Si no lo es, el video NO se analiza y se guarda la imagen qc/<video>_aparato_no_detectado.png para revisarla.": "Before the analysis, the detected Y is checked to be complete and even (three defined arms, of the same width and consistent with the fitted Y). If it is not, the video is NOT analysed and the image qc/<video>_aparato_no_detectado.png is saved for review.",
+  "Análisis de resultados": "Results analysis",
+  "Análisis detenido; el Excel incluye los videos terminados.": "Analysis stopped; the Excel file includes the finished videos.",
+  "Análisis detenido; se guardaron los datos de los videos terminados.": "Analysis stopped; the data of the finished videos were saved.",
+  "Análisis realizados (marque los animales o pruebas)": "Analyses done (tick the animals or tests)",
+  "Análisis realizados (marque los sujetos o ensayos)": "Analyses done (tick the subjects or trials)",
+  "Análisis terminado. Se generó el Excel con los datos crudos.": "Analysis finished. The Excel file with the raw data was generated.",
+  "Análisis terminado. Se guardaron los datos de cada video.": "Analysis finished. The data of each video were saved.",
+  "Aparato": "Apparatus",
+  "Aparato detectado en la muestra seleccionada": "Apparatus detected in the selected sample",
+  "Aparato y locomoción": "Apparatus and locomotion",
+  "Aparato. En cada video se detecta la Y (centro, dirección, largo y ancho de los tres brazos) sobre el fondo estimado del video; el usuario la revisa en «Detección y validación» y la ajusta a mano si la detección es aberrante. Cada brazo empieza al ras del lado del triángulo central (a hw·tan 30° del centro, donde se cruzan las paredes de los brazos vecinos); el triángulo es la zona central neutra.": "Apparatus. In each video the Y (centre, direction, length and width of the three arms) is detected on the video's estimated background; the user checks it in «Detection and validation» and adjusts it by hand if the detection is aberrant. Each arm starts flush with the side of the central triangle (at hw·tan 30° from the centre, where the walls of the neighbouring arms cross); the triangle is the neutral central zone.",
+  "Aparatos detectados": "Apparatus detected",
+  "Aplicar": "Apply",
+  "Aplicar un dato a las marcadas…": "Apply a value to the ticked ones…",
+  "Aplicar un dato a las muestras marcadas": "Apply a value to the ticked samples",
+  "Aquí se muestran el aparato detectado (brazos A, B y C desde el lado del triángulo central) y el rastreo en curso: nariz (rojo), cabeza (naranja), centro (verde), base de la cola (azul) y punta de la cola (morado), con el % del cuerpo dentro de cada brazo.": "Here you see the detected apparatus (arms A, B and C seen from the side of the central triangle) and the tracking in progress: nose (red), head (orange), centre (green), tail base (blue) and tail tip (purple), with the % of the body inside each arm.",
+  "Aquí se muestran el aparato detectado (brazos A, B y C desde el lado del triángulo central) y el rastreo en curso: nariz (rojo), cabeza (naranja), centro (verde), base de la cola (azul) y punta de la cola (morado), con el % del cuerpo dentro de cada brazo. El conteo que se ve aquí es preliminar; los valores definitivos son los del Excel y los informes.": "Here you see the detected apparatus (arms A, B and C seen from the side of the central triangle) and the tracking in progress: nose (red), head (orange), centre (green), tail base (blue) and tail tip (purple), with the % of the body inside each arm. The count shown here is preliminary; the final values are those of the Excel file and the reports.",
+  "Aquí verá los videos mientras se analizan.": "The videos will be shown here while they are analysed.",
+  "Archivo": "File",
+  "Archivo de video": "Video file",
+  "Arrastre las variables a «Filas» (grupos: genotipo, tratamiento, sexo…) o a «Columnas» (p. ej., mes de tratamiento). Doble clic devuelve una variable a «Variables». El animal es siempre la última división de las filas: cada animal aporta un valor por celda.": "Drag the variables to «Rows» (groups: genotype, treatment, sex…) or to «Columns» (e.g. treatment month). Double-click returns a variable to «Variables». The animal is always the last division of the rows: each animal contributes one value per cell.",
+  "Arrastre los puntos: ● centro de la Y (mueve todo el aparato) · ■ extremo de cada brazo (dirección y largo de ese brazo) · ◆ borde del corredor (ancho de los tres brazos). Rueda del ratón = girar la Y; flechas = mover 1 px.": "Drag the points: ● centre of the Y (moves the whole apparatus) · ■ end of each arm (direction and length of that arm) · ◆ corridor edge (width of the three arms). Mouse wheel = rotate the Y; arrows = move 1 px.",
+  "Asomadas": "Peeks",
+  "Asomadas a un brazo sin entrar": "Peeks into an arm without entering",
+  "Asomadas a un brazo sin entrar (estimación)": "Peeks into an arm without entering (estimate)",
+  "Autor del software": "Software author",
+  "Avance del entrenamiento": "Training progress",
+  "B. Alternancia acumulada": "B. Cumulative alternation",
+  "B. Trayectoria del centro del cuerpo": "B. Trajectory of the body centre",
+  "Barras por grupo (media ± EE o el resumen elegido) con un punto por animal; una gráfica por medida elegida en «Valores», organizadas como la tabla dinámica. Línea discontinua: azar (22.2 %) en la alternancia y 0 en el IACG.": "Bars by group (mean ± SEM or the chosen summary) with one point per animal; one plot per measure chosen in «Values», laid out as the pivot table. Dashed line: chance (22.2 %) for alternation and 0 for the IACG.",
+  "Barras por grupo (media ± EE o el resumen elegido) con un punto por animal; una gráfica por medida elegida en «Valores», organizadas como la tabla dinámica. Línea discontinua: azar (22.2 %) en la alternancia y 0 en el IACG.  (clic en la imagen para ampliar)": "Bars by group (mean ± SEM or the chosen summary) with one point per animal; one plot per measure chosen in «Values», laid out as the pivot table. Dashed line: chance (22.2 %) for alternation and 0 for the IACG.  (click the image to enlarge)",
+  "Barridos de cabeza": "Head sweeps",
+  "Barridos de la cabeza estando quieto": "Head sweeps while still",
+  "Barridos de la cabeza estando quieto (estimación)": "Head sweeps while still (estimate)",
+  "Base de la cola": "Tail base",
+  "Batería de pruebas en los mismos animales: próximamente.": "Battery of tests in the same animals: coming soon.",
+  "Brazo": "Arm",
+  "Brazo A": "Arm A",
+  "Brazo B": "Arm B",
+  "Brazo C": "Arm C",
+  "Brazo de cada entrada": "Arm of each entry",
+  "Buscar la mano del experimentador en los primeros (s)": "Look for the experimenter's hand in the first (s)",
+  "C. Mapa de calor del centro del cuerpo": "C. Heat map of the body centre",
+  "C. Porcentaje del cuerpo (sin la cola) dentro de cada brazo; el resto está en el centro": "C. Percentage of the body (without the tail) inside each arm; the rest is in the centre",
+  "Cabeza": "Head",
+  "Cabeza, centro del cuerpo, base y punta de la cola en cada fotograma. La cola se reconoce como una línea delgada y oscura que nace de un extremo del cuerpo; la cabeza es el extremo opuesto. Sin cola visible, la cabeza se asigna combinando el sentido del movimiento, la forma del cuerpo (hocico más angosto) y la continuidad en el tiempo. Concordancia cola–cabeza = % de fotogramas con cola visible en que la cabeza queda en el extremo opuesto (control de calidad).": "Head, body centre, tail base and tail tip in each frame. The tail is recognised as a thin dark line that starts at one end of the body; the head is the opposite end. With no visible tail, the head is assigned by combining the direction of movement, the body shape (narrower snout) and continuity over time. Tail–head agreement = % of frames with a visible tail in which the head is at the opposite end (quality control).",
+  "Cada brazo empieza al ras del lado del triángulo central (a hw·tan30° = 0.577·hw del centro sobre el eje del brazo); el triángulo central es la zona neutra.": "Each arm starts flush with the side of the central triangle (at hw·tan30° = 0.577·hw from the centre along the arm axis); the central triangle is the neutral zone.",
+  "Cada brazo empieza al ras del lado del triángulo central de la Y; el triángulo es el centro.": "Each arm starts flush with the side of the central triangle of the Y; the triangle is the centre.",
+  "Cada celda contiene el promedio de las pruebas del animal en esa combinación; el resumen del grupo usa un valor por animal (n = animales).": "Each cell holds the mean of the animal's tests in that combination; the group summary uses one value per animal (n = animals).",
+  "Cada prueba del animal como un punto: alternancia observada frente a la esperada por su sesgo de giro.": "Each test of the animal as a point: observed alternation against that expected from its turn bias.",
+  "Cada prueba del animal como un punto: alternancia observada frente a la esperada por su sesgo de giro.  (clic en la imagen para ampliar)": "Each test of the animal as a point: observed alternation against that expected from its turn bias.  (click the image to enlarge)",
+  "Cada punto es una prueba. Sobre la diagonal, la alternancia se explica por el sesgo de giro; por encima, el animal alterna más de lo que explica su sesgo (memoria de trabajo; Bak et al., 2017).": "Each point is a test. On the diagonal, the alternation is explained by the turn bias; above it, the animal alternates more than its bias explains (working memory; Bak et al., 2017).",
+  "Cada transición codificada como D (derecha = siguiente brazo en sentido antihorario de la Y), I (izquierda) o M (mismo brazo).": "Each transition coded as D (right, derecha = next arm counter-clockwise in the Y), I (left, izquierda) or M (same arm, mismo).",
+  "Cada video es la prueba de un animal. Revise en la vista de la derecha que el aparato detectado coincida con el laberinto; si la detección es aberrante, ajústelo a mano o cópielo de otra muestra grabada con la misma cámara. Los datos de cada animal se usan en los nombres de los reportes y en los grupos.": "Each video is the test of one animal. Check in the view on the right that the detected apparatus matches the maze; if the detection is aberrant, adjust it by hand or copy it from another sample recorded with the same camera. The data of each animal are used in the report names and in the groups.",
+  "Cadena de tipos de tripleta en orden: S = SAP, a = AAR, r = SAR.": "String of triplet types in order: S = SAP, a = AAR, r = SAR.",
+  "Caja": "Box",
+  "Calibrado: se cuenta una entrada cuando el cuerpo completo (sin la cola) está dentro del brazo, equivalente al criterio de las cuatro patas; validado contra el conteo manual. «Porcentaje del cuerpo sin la cola»: entrada cuando al menos ese % de la silueta está dentro del brazo.": "Calibrated: an entry is counted when the whole body (without the tail) is inside the arm, equivalent to the four-paws criterion; validated against the manual count. «Percentage of the body without the tail»: entry when at least that % of the silhouette is inside the arm.",
+  "Cambiar sesión": "Change session",
+  "Cambiar…": "Change…",
+  "Cambios de dirección ≥ 90° (dentro de un episodio de locomoción o entre dos episodios separados por una detención), por metro recorrido. Regreso (vaivén): episodio que parte en dirección opuesta (&gt; 135°) al anterior.": "Changes of direction ≥ 90° (within a locomotion episode or between two episodes separated by a stop), per metre travelled. Return (back-and-forth): episode that starts in the direction opposite (&gt; 135°) to the previous one.",
+  "Cambios de dirección ≥ 90° (dentro de un episodio de locomoción o entre dos episodios separados por una detención), por metro recorrido. Regreso (vaivén): episodio que parte en dirección opuesta (> 135°) al anterior.": "Changes of direction ≥ 90° (within a locomotion episode or between two episodes separated by a stop), per metre travelled. Return (back-and-forth): episode that starts in the direction opposite (> 135°) to the previous one.",
+  "Cancelado": "Cancelled",
+  "Cancelando…": "Cancelling…",
+  "Cancelar": "Cancel",
+  "Carpeta": "Folder",
+  "Carpeta base donde están las carpetas con videos": "Base folder that holds the folders with videos",
+  "Carpeta de datos:": "Data folder:",
+  "Carpeta de origen": "Source folder",
+  "Carpeta de reportes": "Reports folder",
+  "Carpeta de reportes:": "Reports folder:",
+  "Carpeta de resultados": "Results folder",
+  "Carpeta de resultados del análisis interrumpido (contiene resultados.jsonl)": "Results folder of the interrupted analysis (it contains resultados.jsonl)",
+  "Carpeta de resultados:": "Results folder:",
+  "Casilla o barra espaciadora = marcar · clic o flechas = moverse · Enter = guardar": "Box or space bar = tick · click or arrows = move · Enter = save",
+  "Categoría": "Category",
+  "Centro": "Centre",
+  "Cepa": "Strain",
+  "Cepa 1": "Strain 1",
+  "Cerrar": "Close",
+  "Circuitos de giro constante (n)": "Constant-turn circuits (n)",
+  "Claro": "Light",
+  "Clasificación descriptiva: memoria (exceso ≥ +10 pp), perseverativo / vaivén (≤ −10 pp), estrategia de giro (exceso &lt; 10 pp y ≥ 70% de giros a un lado), sin patrón claro, o insuficiente (&lt; 10 tripletas). Umbrales ajustables.": "Descriptive classification: memory (excess ≥ +10 pp), perseverative / back-and-forth (≤ −10 pp), turn strategy (excess &lt; 10 pp and ≥ 70% of turns to one side), no clear pattern, or insufficient (&lt; 10 triplets). Adjustable thresholds.",
+  "Clasificación descriptiva: memoria (exceso ≥ +10 pp), perseverativo / vaivén (≤ −10 pp), estrategia de giro (exceso < 10 pp y ≥ 70% de giros a un lado), sin patrón claro, o insuficiente (< 10 tripletas). Umbrales ajustables.": "Descriptive classification: memory (excess ≥ +10 pp), perseverative / back-and-forth (≤ −10 pp), turn strategy (excess < 10 pp and ≥ 70% of turns to one side), no clear pattern, or insufficient (< 10 triplets). Adjustable thresholds.",
+  "Clic en la casilla de un animal = todas sus pruebas · doble clic = expandir · clic en un encabezado = filtrar": "Click an animal's box = all its tests · double-click = expand · click a heading = filter",
+  "Clic en un encabezado = filtrar esa columna": "Click a heading = filter that column",
+  "Columnas": "Columns",
+  "Columnas de la tabla": "Table columns",
+  "Columnas…": "Columns…",
+  "Comp.": "Comp.",
+  "Comparación entre las pruebas del animal": "Comparison between the animal's tests",
+  "Comparación entre pruebas": "Comparison between tests",
+  "Composición de las tripletas": "Composition of the triplets",
+  "Composición de las tripletas de entradas por grupo": "Composition of the entry triplets by group",
+  "Composición de las tripletas de entradas por prueba": "Composition of the entry triplets per test",
+  "Composición de las tripletas por prueba": "Composition of the triplets per test",
+  "Conductas": "Behaviours",
+  "Configuración": "Settings",
+  "Contenido": "Contents",
+  "Continuar con la siguiente muestra ▶": "Continue with the next sample ▶",
+  "Control de calidad": "Quality control",
+  "Control de calidad: trayectorias": "Quality control: trajectories",
+  "Copia el aparato de esta muestra (centro, dirección, largo y ancho de los brazos) a todas las filas con casilla, p. ej. los videos grabados con la misma cámara y el laberinto en el mismo lugar.": "Copies this sample's apparatus (centre, direction, arm length and width) to all the ticked rows, e.g. the videos recorded with the same camera and the maze in the same place.",
+  "Copiar de la muestra anterior": "Copy from the previous sample",
+  "Corrija antes de aplicar:": "Correct before applying:",
+  "Corrija antes de aplicar: ": "Correct before applying: ",
+  "Crear sesión": "Create session",
+  "Criterio": "Criterion",
+  "Criterio calibrado contra el conteo manual: el centroide pasa la boca del brazo más 1.52·b (b = √área del ratón); en ese momento el 100 % del cuerpo sin la cola está dentro del brazo (mediana en 180 entradas de 7 videos), equivalente al criterio de las cuatro patas dentro del brazo (Kraeuter et al., 2019; Prieur y Jadavji, 2019).": "Criterion calibrated against the manual count: the centroid passes the arm mouth plus 1.52·b (b = √mouse area); at that moment 100 % of the body without the tail is inside the arm (median over 180 entries from 7 videos), equivalent to the four-paws-inside-the-arm criterion (Kraeuter et al., 2019; Prieur and Jadavji, 2019).",
+  "Criterio calibrado contra el conteo manual: el centroide pasa la boca del brazo más 1.52·b (b = √área del ratón); en ese momento el 100 % del cuerpo sin la cola está dentro del brazo (mediana en 180 entradas de 7 videos), equivalente al criterio de las cuatro patas dentro del brazo (Wall y Messier, 2002; Kraeuter et al., 2019) y al de las patas traseras completamente dentro del brazo (Prieur y Jadavji, 2019).": "Criterion calibrated against manual counts: the centroid passes the arm mouth plus 1.52·b (b = √mouse area); at that moment 100 % of the body without the tail is inside the arm (median over 180 entries from 7 videos), equivalent to the four-paws-inside-the-arm criterion (Wall and Messier, 2002; Kraeuter et al., 2019) and to the hind-paws-completely-inside criterion (Prieur and Jadavji, 2019).",
+  "Criterio de entrada calibrado y validado contra conteos manuales.": "Entry criterion calibrated and validated against manual counts.",
+  "Criterio de entrada y detección": "Entry criterion and detection",
+  "Criterio «% del cuerpo»: salida del brazo con menos de (% del cuerpo)": "«% of the body» criterion: arm exit with less than (% of the body)",
+  "Cuadro a cuadro": "Frame by frame",
+  "Cuerpo &gt; 1.25 veces su largo típico sin desplazarse (≥ 0.5 s): postura de evaluación de riesgo. Estimación.": "Body &gt; 1.25 times its typical length without moving (≥ 0.5 s): risk-assessment posture. Estimate.",
+  "Cuerpo &gt; 1.25 veces su largo típico sin desplazarse (≥ 0.5 s): postura de evaluación de riesgo. Estimación. Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "Body &gt; 1.25 times its typical length without moving (≥ 0.5 s): risk-assessment posture. Estimate. Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "Cuerpo > 1.25 veces su largo típico sin desplazarse (≥ 0.5 s): postura de evaluación de riesgo. Estimación.": "Body > 1.25 times its typical length without moving (≥ 0.5 s): risk-assessment posture. Estimate.",
+  "Cuerpo > 1.25 veces su largo típico sin desplazarse (≥ 0.5 s): postura de evaluación de riesgo. Estimación. Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "Body > 1.25 times its typical length without moving (≥ 0.5 s): risk-assessment posture. Estimate. Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "Cuerpo completo (sin la cola) dentro del brazo: criterio calibrado contra el conteo manual, equivalente a las cuatro patas": "Whole body (without the tail) inside the arm: criterion calibrated against the manual count, equivalent to the four paws",
+  "Cuerpo completo dentro del brazo (≈ 4 patas; calibrado)": "Whole body inside the arm (≈ 4 paws; calibrated)",
+  "Curso de la prueba": "Course of the test",
+  "Curso de las pruebas": "Course of the tests",
+  "Curso de las pruebas del animal": "Course of the animal's tests",
+  "Curso por minuto": "Course per minute",
+  "Curso por minuto de cada prueba": "Course per minute of each test",
+  "Curso temporal": "Time course",
+  "Curva: alternancia de un animal que solo sigue su preferencia de giro, sin recordar el brazo anterior (pD² + pI²).\nPor encima: alterna más de lo que explica su sesgo (memoria de trabajo). Sobre la curva: estrategia de giro.\nPor debajo: perseverancia / vaivén. Tabla: número de animales por estrategia (clasificación descriptiva).": "Curve: alternation of an animal that only follows its turn preference, without remembering the previous arm (pR² + pL²).\nAbove: it alternates more than its bias explains (working memory). On the curve: turn strategy.\nBelow: perseveration / back-and-forth. Table: number of animals per strategy (descriptive classification).",
+  "Curva: alternancia de un animal que solo sigue su preferencia de giro, sin recordar el brazo anterior (pD² + pI²). Por encima: alterna más de lo que explica su sesgo (memoria de trabajo). Sobre la curva: estrategia de giro. Por debajo: perseverancia / vaivén. Tabla: número de animales por estrategia (clasificación descriptiva).": "Curve: alternation of an animal that only follows its turn preference, without remembering the previous arm (pR² + pL²). Above: it alternates more than its bias explains (working memory). On the curve: turn strategy. Below: perseveration / back-and-forth. Table: number of animals per strategy (descriptive classification).",
+  "Código fuente: https://github.com/HummarRD/ABRIL-YMaze": "Source code: https://github.com/HummarRD/ABRIL-YMaze",
+  "Código fuente: https://github.com/HummarRD/ABRIL-YMaze · Licencia GNU GPL v3": "Source code: https://github.com/HummarRD/ABRIL-YMaze · GNU GPL v3 licence",
+  "Código fuente: https://github.com/HummarRD/ABRIL-YMaze · Licencia MIT": "Source code: https://github.com/HummarRD/ABRIL-YMaze · MIT licence",
+  "Cómo ajustar": "How to adjust",
+  "D. Distancia recorrida por minuto": "D. Distance travelled per minute",
+  "D. Mapa de calor de la nariz": "D. Heat map of the nose",
+  "Dato a quitar de toda la sesión:": "Field to remove from the whole session:",
+  "Dato a quitar de toda la sesión:\n": "Field to remove from the whole session:\n",
+  "Dato a quitar de toda la sesión: ": "Field to remove from the whole session: ",
+  "Dato:": "Field:",
+  "Definición": "Definition",
+  "Desmarque las columnas que no quiere ver (los datos se conservan). Los datos agregados con «＋ Añadir dato…»\no importados de la lista de animales se pueden eliminar por completo de la sesión.": "Untick the columns you do not want to see (the data are kept). Fields added with «＋ Add field…»\nor imported from the animal list can be deleted completely from the session.",
+  "Desmarque las columnas que no quiere ver (los datos se conservan). Los datos agregados con «＋ Añadir dato…» o importados de la lista de animales se pueden eliminar por completo de la sesión.": "Untick the columns you do not want to see (the data are kept). Fields added with «＋ Add field…» or imported from the animal list can be deleted completely from the session.",
+  "Detección y medidas": "Detection and measures",
+  "Detección y validación": "Detection and validation",
+  "Detección, inicio y locomoción": "Detection, start and locomotion",
+  "Detectando el aparato…": "Detecting the apparatus…",
+  "Detener": "Stop",
+  "Detener el video si el ratón no aparece en los primeros (s)": "Stop the video if the mouse does not appear in the first (s)",
+  "Detenido: ningún video había terminado": "Stopped: no video had finished",
+  "Deteniendo en el siguiente paso…": "Stopping at the next step…",
+  "Deteniendo… se interrumpen los videos en curso y se genera el Excel con los videos ya terminados.": "Stopping… the videos in progress are interrupted and the Excel file is generated with the videos already finished.",
+  "Distancia (m)": "Distance (m)",
+  "Distancia en el último minuto completo / distancia en el primero (&lt; 1 = disminución de la actividad).": "Distance in the last complete minute / distance in the first (&lt; 1 = decrease in activity).",
+  "Distancia en el último minuto completo / distancia en el primero (< 1 = disminución de la actividad).": "Distance in the last complete minute / distance in the first (< 1 = decrease in activity).",
+  "Distancia por zona (m, media)": "Distance by zone (m, mean)",
+  "Distancia recorrida (m)": "Distance travelled (m)",
+  "Distancia típica entre la cabeza y la base de la cola durante la locomoción (cm). Estimación no validada: depende de la detección de la nariz, la cabeza y la cola en la vista cenital y no se ha comparado con un observador.": "Typical distance between the head and the tail base during locomotion (cm). Unvalidated estimate: depends on detecting the nose, head and tail in the top view; it has not been compared with a human observer.",
+  "Distancia, velocidad, inmovilidad, habituación y forma de la trayectoria en cada prueba del animal.": "Distance, speed, immobility, habituation and trajectory shape in each test of the animal.",
+  "Distancia, velocidad, inmovilidad, habituación y forma de la trayectoria por grupo, con un punto por animal.": "Distance, speed, immobility, habituation and trajectory shape by group, with one point per animal.",
+  "Distancia, velocidad, inmovilidad, habituación y forma de la trayectoria por grupo, con un punto por animal.  (clic en la imagen para ampliar)": "Distance, speed, immobility, habituation and trajectory shape by group, with one point per animal.  (click the image to enlarge)",
+  "Distribución espacial": "Spatial distribution",
+  "Duración analizada": "Duration analysed",
+  "Duración de la grabación": "Recording duration",
+  "Durante el análisis": "During the analysis",
+  "Día de prueba": "Test day",
+  "Días de tratamiento": "Days of treatment",
+  "Días de tratamiento al día de la prueba": "Days of treatment on the test day",
+  "Ejemplo con datos de demostración; el gráfico real usa los animales y grupos elegidos.": "Example with demonstration data; the real figure uses the animals and groups you choose.",
+  "El análisis guarda los datos de cada video; el Excel, los gráficos y los informes PDF se generan": "The analysis saves the data of each video; the Excel file, figures and PDF reports are generated",
+  "El archivo no es una sesión de ABRIL válida.": "The file is not a valid ABRIL session.",
+  "El factor s debe estar entre 0.3 y 1.": "The factor s must be between 0.3 and 1.",
+  "El nombre ABRIL y sus logotipos no forman parte de la licencia.": "The ABRIL name and logos are not covered by the licence.",
+  "El video ya estaba analizado: se marcó para volver a analizarse.": "The video had already been analysed: it was marked to be analysed again.",
+  "Elegir video para vista previa": "Choose a video for the preview",
+  "Elegir…": "Choose…",
+  "Elija al menos una medida en «Valores».": "Choose at least one measure in «Values».",
+  "Elija qué generar (gráficos, Excel o informe PDF).": "Choose what to generate (figures, Excel or PDF report).",
+  "Eliminar…": "Delete…",
+  "En el reporte global: un grupo por combinación de «Filas» y «Columnas» (hoja «Gráficas» del Excel, carpeta «graficos» e informe PDF). En los reportes individuales: los mismos gráficos para cada animal, con una barra o panel por prueba (útil cuando tiene varias, p. ej. una por mes).": "In the global report: one group per combination of «Rows» and «Columns» («Figures» sheet of the Excel file, «graficos» folder and PDF report). In the individual reports: the same figures for each animal, with one bar or panel per test (useful when it has several, e.g. one per month).",
+  "Ensayo": "Trial",
+  "Enter  guarda y baja": "Enter  saves and moves down",
+  "Entrada a un brazo": "Arm entry",
+  "Entrada a un brazo:": "Arm entry:",
+  "Entrada: avance del cuerpo (× b)  cuerpo completo dentro, ≈ 4 patas": "Entry: body advance (× b)  whole body inside, ≈ 4 paws",
+  "Entrada: boca del brazo (× hw)": "Entry: arm mouth (× hw)",
+  "Entradas": "Entries",
+  "Entradas A / B / C": "Entries A / B / C",
+  "Entradas al brazo A": "Entries into arm A",
+  "Entradas al brazo B": "Entries into arm B",
+  "Entradas al brazo C": "Entries into arm C",
+  "Entradas por brazo": "Entries per arm",
+  "Entradas totales": "Total entries",
+  "Entradas y tiempo en cada brazo (A, B, C) y en el centro, por grupo, con un valor por animal.": "Entries and time in each arm (A, B, C) and in the centre, by group, with one value per animal.",
+  "Entradas y tiempo en cada brazo (A, B, C) y en el centro, por grupo, con un valor por animal.  (clic en la imagen para ampliar)": "Entries and time in each arm (A, B, C) and in the centre, by group, with one value per animal.  (click the image to enlarge)",
+  "Entradas y tiempo en cada brazo y en el centro en cada prueba del animal.": "Entries and time in each arm and in the centre in each test of the animal.",
+  "Entradas y tiempo en cada brazo y en el centro en cada prueba del animal.  (clic en la imagen para ampliar)": "Entries and time in each arm and in the centre in each test of the animal.  (click the image to enlarge)",
+  "Entradas y tiempo por brazo": "Entries and time per arm",
+  "Entropía del uso de los brazos": "Entropy of arm use",
+  "Episodios de inmovilidad": "Immobility episodes",
+  "Error: vea el registro": "Error: see the log",
+  "Esa carpeta no contiene resultados.jsonl.\nNormalmente es la subcarpeta resultados_ABRIL dentro de la carpeta de videos.": "That folder does not contain resultados.jsonl.\nIt is normally the resultados_ABRIL subfolder inside the video folder.",
+  "Esa carpeta no contiene resultados.jsonl. Normalmente es la subcarpeta resultados_ABRIL dentro de la carpeta de videos.": "That folder does not contain resultados.jsonl. It is normally the resultados_ABRIL subfolder inside the video folder.",
+  "Esc  descarta": "Esc  discards",
+  "Escala px/cm:": "Scale px/cm:",
+  "Escala vacía = se calibra en cada video con el largo del brazo (o con el ancho del corredor).": "Empty scale = calibrated in each video from the arm length (or from the corridor width).",
+  "Escriba un nombre para la sesión.": "Type a name for the session.",
+  "Espere a que termine el proceso en curso.": "Wait until the current process ends.",
+  "Espere a que termine la detección automática de esta muestra.": "Wait until the automatic detection of this sample ends.",
+  "Espere a que termine o detenga el análisis antes de cambiar de sesión.": "Wait until the analysis ends, or stop it, before changing session.",
+  "Estado": "Status",
+  "Estando inmóvil, giros rápidos del eje cabeza–base de la cola (&gt; 90 °/s durante ≥ 0.2 s).": "While immobile, fast turns of the head–tail base axis (&gt; 90 °/s for ≥ 0.2 s).",
+  "Estando inmóvil, giros rápidos del eje cabeza–base de la cola (&gt; 90 °/s durante ≥ 0.2 s). Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "While immobile, fast turns of the head–tail base axis (&gt; 90 °/s for ≥ 0.2 s). Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "Estando inmóvil, giros rápidos del eje cabeza–base de la cola (> 90 °/s durante ≥ 0.2 s).": "While immobile, fast turns of the head–tail base axis (> 90 °/s for ≥ 0.2 s).",
+  "Estando inmóvil, giros rápidos del eje cabeza–base de la cola (> 90 °/s durante ≥ 0.2 s). Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "While immobile, fast turns of the head–tail base axis (> 90 °/s for ≥ 0.2 s). Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "Este video ya estaba analizado: se marcó para volver a analizarse con el nuevo ajuste (Iniciar análisis lo incluye aunque esté activado «Analizar solo los videos pendientes»).": "This video had already been analysed: it was marked to be analysed again with the new adjustment («Start analysis» includes it even when «Analyse only the session's pending videos» is on).",
+  "Estos valores están calibrados contra el conteo manual de referencia: al cumplirse el criterio de entrada, el 100 % del\ncuerpo (sin la cola) ya está dentro del brazo, es decir, el criterio de las cuatro patas dentro del brazo. Cada brazo\nempieza en el lado del triángulo central (0.577·hw del centro). Cámbielos solo si valida el nuevo criterio contra\nconteos manuales. hw = media-anchura del brazo; b = raíz del área del ratón (ambos se miden en cada video).": "These values are calibrated against the reference manual count: when the entry criterion is met, 100 % of the\nbody (without the tail) is already inside the arm, i.e. the four-paws-inside-the-arm criterion. Each arm\nstarts at the side of the central triangle (0.577·hw from the centre). Change them only if you validate the new criterion against\nmanual counts. hw = arm half-width; b = square root of the mouse area (both are measured in each video).",
+  "Estos valores están calibrados contra el conteo manual de referencia: al cumplirse el criterio de entrada, el 100 % del cuerpo (sin la cola) ya está dentro del brazo, es decir, el criterio de las cuatro patas dentro del brazo. Cada brazo empieza en el lado del triángulo central (0.577·hw del centro). Cámbielos solo si valida el nuevo criterio contra conteos manuales. hw = media-anchura del brazo; b = raíz del área del ratón (ambos se miden en cada video).": "These values are calibrated against the reference manual count: when the entry criterion is met, 100 % of the body (without the tail) is already inside the arm, i.e. the four-paws-inside-the-arm criterion. Each arm starts at the side of the central triangle (0.577·hw from the centre). Change them only if you validate the new criterion against manual counts. hw = arm half-width; b = square root of the mouse area (both are measured in each video).",
+  "Estr. de giro": "Turn strat.",
+  "Estrategia": "Strategy",
+  "Estrategia de exploración": "Exploration strategy",
+  "Estrategia de exploración (n = ensayos)": "Exploration strategy (n = trials)",
+  "Estrategia de exploración (n = pruebas)": "Exploration strategy (n = tests)",
+  "Estrategia de exploración y primer brazo visitado en cada prueba del animal.": "Exploration strategy and first arm visited in each test of the animal.",
+  "Estrategia y primer brazo": "Strategy and first arm",
+  "Estrategia y primer brazo por prueba": "Exploration strategy and first arm per test",
+  "Estrategia: exceso de alternancia sobre el sesgo para 'memoria' (pp)": "Strategy: alternation above the bias for 'memory' (pp)",
+  "Estrategia: proporción de giros a un lado para 'estrategia de giro'": "Strategy: proportion of turns to one side for 'turn strategy'",
+  "Estrategias de búsqueda (Cooke et al., 2020)": "Search strategies (Cooke et al., 2020)",
+  "Excel de datos crudos": "Raw-data Excel",
+  "Excel de datos crudos actualizado con los datos de los sujetos.": "Raw-data Excel updated with the subject data.",
+  "Excel global…": "Global Excel…",
+  "Excel o CSV": "Excel or CSV",
+  "Exploración con la nariz estando quieto (cm)": "Nose exploration while still (cm)",
+  "Exploración con la nariz estando quieto (cm) (estimación)": "Nose exploration while still (cm) (estimate)",
+  "F2  editar dentro del texto": "F2  edit inside the text",
+  "Familiarización": "Familiarisation",
+  "Fecha": "Date",
+  "Fecha de inicio del tratamiento (DD-MM-AAAA)": "Treatment start date (DD-MM-YYYY)",
+  "Fecha de la prueba": "Test date",
+  "Fecha de nacimiento": "Date of birth",
+  "Fecha de nacimiento (DD-MM-AAAA)": "Date of birth (DD-MM-YYYY)",
+  "Fecha del informe": "Report date",
+  "Fechas en formato DD-MM-AAAA. La fila 2 es un ejemplo: reemplácela o bórrela.": "Dates in DD-MM-YYYY format. Row 2 is an example: replace it or delete it.",
+  "Figuras de cada prueba": "Figures of each test",
+  "Filas": "Rows",
+  "Filas (grupos)": "Rows (groups)",
+  "Fracción de la silueta del ratón SIN la cola (la cola delgada se elimina con una apertura morfológica) que está dentro de cada brazo, en cada fotograma.": "Fraction of the mouse silhouette WITHOUT the tail (the thin tail is removed with a morphological opening) that is inside each arm, in each frame.",
+  "Fuerza del sesgo de giro (0–1)": "Turn bias strength (0–1)",
+  "Generando el Excel con los datos crudos…": "Generating the Excel file with the raw data…",
+  "Generando…": "Generating…",
+  "Generar": "Generate",
+  "Generar reporte global": "Generate global report",
+  "Generar reportes individuales": "Generate individual reports",
+  "Genotipo": "Genotype",
+  "Genotipo + sexo": "Genotype + sex",
+  "Genotipo + tratamiento": "Genotype + treatment",
+  "Genotipo + tratamiento + mes": "Genotype + treatment + month",
+  "Genotipo + tratamiento + sexo": "Genotype + treatment + sex",
+  "Genotipo 1": "Genotype 1",
+  "Genotipo 1 · Tratamiento 1": "Genotype 1 · Treatment 1",
+  "Genotipo 2": "Genotype 2",
+  "Genotipo · Tratamiento": "Genotype · Treatment",
+  "Giros alternados seguidos (DIDI): vaivén entre dos brazos (A→B→A→B). Es la forma repetitiva de interrumpir la alternancia.": "Repeated alternating turns (DIDI): back and forth between two arms (A→B→A→B). It is the repetitive way of breaking the alternation.",
+  "Giros iguales seguidos (DDDD o IIII): el animal recorre la Y en círculo (A→B→C→A…). Alterna, pero con una estrategia repetitiva de giro, no necesariamente por memoria.": "Repeated identical turns (DDDD or IIII): the animal goes round the Y in a circle (A→B→C→A…). It alternates, but with a repetitive turn strategy, not necessarily from memory.",
+  "Giros ≥ 90° por metro": "Turns ≥ 90° per metre",
+  "Global (todos los animales)": "Global (all animals)",
+  "Glosario": "Glossary",
+  "Gris aserrín": "Bedding grey",
+  "Grupo": "Group",
+  "Grupo + mes de tratamiento": "Group + treatment month",
+  "Grupo + sexo": "Group + sex",
+  "Gráficas": "Figures",
+  "Gráficos": "Figures",
+  "Gráficos de cada prueba: ninguno": "Figures of each test: none",
+  "Gráficos del reporte global": "Figures of the global report",
+  "Gráficos elegidos": "Chosen figures",
+  "Gráficos globales": "Global figures",
+  "Gráficos globales…": "Global figures…",
+  "Gráficos individuales": "Individual figures",
+  "Guardar plantilla de lista de animales": "Save animal list template",
+  "Guardar video de control (x4) con el aparato y los puntos del cuerpo": "Save a control video (x4) with the apparatus and the body points",
+  "Guardar y cerrar": "Save and close",
+  "Habituación": "Habituation",
+  "Haga clic en cada carpeta que quiera analizar (puede marcar varias, en cualquier nivel). Use el signo + a la izquierda para ver sus subcarpetas.": "Click each folder you want to analyse (you can tick several, at any level). Use the + sign on the left to see its subfolders.",
+  "Hembra": "Female",
+  "IACG": "IACG",
+  "IACG (alternancia corregida por giro)": "IACG (turn-corrected alternation)",
+  "ID en reportes": "ID in reports",
+  "Igual que Windows": "Same as Windows",
+  "Importar lista de animales…": "Import animal list…",
+  "Informe PDF": "PDF report",
+  "Informe PDF…": "PDF report…",
+  "Informe global · laberinto en Y": "Global report · Y-maze",
+  "Inicio del tratamiento\n(DD-MM-AAAA)": "Treatment start\n(DD-MM-YYYY)",
+  "Inicio del tratamiento (DD-MM-AAAA)": "Treatment start (DD-MM-YYYY)",
+  "Inicio trat.": "Treat. start",
+  "Inmovilidad: duración mínima (s)": "Immobility: minimum duration (s)",
+  "Inmovilidad: velocidad menor a (cm/s)": "Immobility: speed below (cm/s)",
+  "Inmóvil (s)": "Immobile (s)",
+  "Instantánea no disponible\n(video no encontrado)": "Snapshot not available\n(video not found)",
+  "Instantánea no disponible (video no encontrado)": "Snapshot not available (video not found)",
+  "Instantánea, trayectoria y mapas de calor": "Snapshot, trajectory and heat maps",
+  "Instrucciones": "Instructions",
+  "Interfaz en español o en inglés (barra lateral: Idioma · Language).": "Interface in Spanish or English (sidebar: Idioma · Language).",
+  "Interrupciones por AAR (n)": "Interruptions by AAR (n)",
+  "Interrupciones por SAR (n)": "Interruptions by SAR (n)",
+  "LABERINTO EN Y": "Y-MAZE",
+  "La cabeza cruza la boca de un brazo (más allá del cruce de las paredes) mientras el cuerpo permanece en el centro (≥ 0.2 s) y no sigue una entrada a ese brazo: exploración sin entrar.": "The head crosses the mouth of an arm (beyond the crossing of the walls) while the body stays in the centre (≥ 0.2 s) and no entry into that arm follows: exploration without entering.",
+  "La cabeza cruza la boca de un brazo (más allá del cruce de las paredes) mientras el cuerpo permanece en el centro (≥ 0.2 s) y no sigue una entrada a ese brazo: exploración sin entrar. Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "The head crosses the mouth of an arm (beyond the crossing of the walls) while the body stays in the centre (≥ 0.2 s) and no entry into that arm follows: exploration without entering. Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "La fecha debe ser DD-MM-AAAA.": "The date must be DD-MM-YYYY.",
+  "La lista no tiene la columna «Número de animal».": "The list has no «Animal number» column.",
+  "La muestra seleccionada aún no tiene aparato detectado.": "The selected sample has no detected apparatus yet.",
+  "La vista del análisis aparecerá aquí al iniciar.": "The analysis view will appear here when the analysis starts.",
+  "Laberinto en Y": "Y-maze",
+  "Laberinto en Y (alternancia espontánea)": "Y-maze (spontaneous alternation)",
+  "Laberinto en Y · alternancia espontánea": "Y-maze · spontaneous alternation",
+  "Laberinto en Y — alternancia espontánea": "Y-maze — spontaneous alternation",
+  "Laberinto en Y: alternancia espontánea, locomoción y postura.": "Y-maze: spontaneous alternation, locomotion and posture.",
+  "Largo del brazo, centro → pared (cm):": "Arm length, centre → wall (cm):",
+  "Largo del cuerpo, cabeza–base de la cola (cm)": "Body length, head–tail base (cm)",
+  "Largo del cuerpo, cabeza–base de la cola (cm) (estimación)": "Body length, head–tail base (cm) (estimate)",
+  "Las 3 secuencias de 4 giros más repetidas por el animal.": "The 3 sequences of 4 turns most repeated by the animal.",
+  "Las figuras globales aplicadas al animal, una barra por prueba: % de tripletas SAP, AAR y SAR en cada prueba.": "The global figures applied to the animal, one bar per test: % of SAP, AAR and SAR triplets in each test.",
+  "Las figuras globales aplicadas al animal, una barra por prueba: % de tripletas SAP, AAR y SAR en cada prueba.  (clic en la imagen para ampliar)": "The global figures applied to the animal, one bar per test: % of SAP, AAR and SAR triplets in each test.  (click the image to enlarge)",
+  "Las filas en rojo tienen observaciones del control de calidad (sección «Observaciones y referencias»).": "The rows in red have quality-control notes (section «Notes and references»).",
+  "Las filas en rojo tienen observaciones del control de calidad (sección «Observaciones»).": "The rows in red have quality-control notes (section «Notes»).",
+  "Las medidas elegidas en «Valores», una barra por prueba del animal.": "The measures chosen in «Values», one bar per test of the animal.",
+  "Latencia 1.ª entrada (s)": "Latency to 1st entry (s)",
+  "Latencia a la primera entrada (s)": "Latency to the first entry (s)",
+  "Levantamientos": "Rearings",
+  "Levantamientos (número)": "Rearings (number)",
+  "Levantamientos (número) (estimación)": "Rearings (number) (estimate)",
+  "Levantamientos (s)": "Rearings (s)",
+  "Levantamientos (s) (estimación)": "Rearings (s) (estimate)",
+  "Levantamientos, asomadas sin entrar, barridos de la cabeza, posturas estiradas y exploración con la nariz en cada prueba del animal. Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "Rearings, peeks without entering, head sweeps, stretched postures and nose exploration in each test of the animal. Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "Levantamientos, asomadas sin entrar, barridos de la cabeza, posturas estiradas y exploración con la nariz por grupo.": "Rearings, peeks without entering, head sweeps, stretched postures and nose exploration by group.",
+  "Levantamientos, asomadas sin entrar, barridos de la cabeza, posturas estiradas y exploración con la nariz por grupo.  (clic en la imagen para ampliar)": "Rearings, peeks without entering, head sweeps, stretched postures and nose exploration by group.  (click the image to enlarge)",
+  "Levantamientos, asomadas sin entrar, barridos de la cabeza, posturas estiradas y exploración con la nariz por grupo. Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "Rearings, peeks without entering, head sweeps, stretched postures and nose exploration by group. Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "Levantamientos, asomadas sin entrar, barridos de la cabeza, posturas estiradas y exploración con la nariz por grupo. Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.  (clic en la imagen para ampliar)": "Rearings, peeks without entering, head sweeps, stretched postures and nose exploration by group. Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.  (click the image to enlarge)",
+  "Levantamientos, asomadas, barridos de cabeza y posturas estiradas son estimaciones no validadas: se infieren de la silueta vista desde arriba con umbrales heurísticos y no se han comparado con un observador.": "Rearings, peeks, head sweeps and stretched postures are unvalidated estimates: they are inferred from the silhouette seen from above with heuristic thresholds and have not been compared with a human observer.",
+  "Leyendo los análisis…": "Reading the analyses…",
+  "Leyendo trayectorias…": "Reading trajectories…",
+  "Licencia del software: GNU GPL v3 o posterior (archivo LICENSE).": "Software licence: GNU GPL v3 or later (LICENSE file).",
+  "Lista de animales:": "Animal list:",
+  "Listo": "Ready",
+  "Listo para comenzar.": "Ready to start.",
+  "Locomoción": "Locomotion",
+  "Locomoción e inmovilidad (media ± EE; puntos = animales)": "Locomotion and immobility (mean ± SEM; points = animals)",
+  "Locomoción y forma de la trayectoria": "Locomotion and trajectory shape",
+  "Locomoción y forma de la trayectoria por prueba": "Locomotion and trajectory shape per test",
+  "Los gráficos del reporte global aplicados a un solo animal: cada prueba es un grupo. Útiles cuando el animal tiene varias pruebas (p. ej., una por mes de tratamiento).": "The global-report figures applied to a single animal: each test is a group. Useful when the animal has several tests (e.g. one per treatment month).",
+  "Los gráficos individuales se eligen en «Gráficos disponibles y ejemplos» y se guardan en la carpeta de cada animal. El informe PDF individual, si lo pide, incluye siempre todas las figuras: un resumen del animal y una sección por prueba que empieza en una página nueva.": "The individual figures are chosen in «Figures available and examples» and saved in each animal's folder. The individual PDF report, if requested, always includes every figure: a summary of the animal and one section per test that starts on a new page.",
+  "Los gráficos se eligen uno por uno en «Gráficos disponibles y ejemplos» (abajo a la izquierda), con una imagen de ejemplo y lo que muestra cada uno. Se guardan en la carpeta «graficos» del reporte, se incluyen en la hoja «Gráficas» del Excel y, si lo pide, en el informe PDF.": "The figures are chosen one by one in «Figures available and examples» (bottom left), with an example image and what each one shows. They are saved in the report's «graficos» folder, included in the «Gráficas» sheet of the Excel workbook and, if requested, in the PDF report.",
+  "Los reportes (Excel, gráficos, mapas e informes) se generan solo cuando los pida en «Reportes». ¿Ir a «Reportes»?": "The reports (Excel, figures, maps and reports) are generated only when you ask for them in «Reports». Go to «Reports»?",
+  "Los valores se aplican al pulsar «Aceptar» y quedan registrados en la hoja «Parámetros» de cada Excel.": "Values are applied when you press «OK» and are recorded in the «Parameters» sheet of each Excel file.",
+  "Macho": "Male",
+  "Mapa de calor del centro del cuerpo de cada prueba del animal en un solo panel, con la misma escala de color.": "Heat map of the body centre of each test of the animal in one panel, with the same colour scale.",
+  "Mapa de calor del centro del cuerpo de cada prueba del animal en un solo panel, con la misma escala de color.  (clic en la imagen para ampliar)": "Heat map of the body centre of each test of the animal in one panel, with the same colour scale.  (click the image to enlarge)",
+  "Mapas de calor individuales (permanencia; azul = poco, amarillo = mucho)": "Individual heat maps (time spent; blue = little, yellow = a lot)",
+  "Mapas de calor por grupo": "Heat maps by group",
+  "Mapas de calor por grupo · laberinto normalizado (A arriba)": "Heat maps by group · normalised maze (A top)",
+  "Mapas de calor por prueba": "Heat maps per test",
+  "Mapas de calor por prueba · laberinto normalizado (A arriba)": "Heat maps per test · normalised maze (A at the top)",
+  "Mapas de calor promedio por grupo\n(laberinto normalizado en cm: A arriba, B abajo-izquierda, C abajo-derecha)": "Mean heat maps by group\n(maze normalised in cm: A top, B bottom-left, C bottom-right)",
+  "Mapas de calor promedio por grupo (laberinto normalizado en cm: A arriba, B abajo-izquierda, C abajo-derecha)": "Mean heat maps by group (maze normalised in cm: A top, B bottom-left, C bottom-right)",
+  "Marcar las sin validar": "Tick the non-validated ones",
+  "Marcar todas": "Tick all",
+  "Marcar todas las subcarpetas visibles": "Tick all visible subfolders",
+  "Marcar todo": "Tick all",
+  "Marcar todos": "Tick all",
+  "Marcó «Gráficos elegidos» pero no eligió ninguno en «Gráficos disponibles y ejemplos».": "You ticked «Chosen figures» but did not choose any in «Figures available and examples».",
+  "Marque (casilla) las muestras que recibirán este aparato.": "Tick (box) the samples that will receive this apparatus.",
+  "Marque al menos una carpeta.": "Tick at least one folder.",
+  "Marque primero las muestras (casilla de la primera columna).": "First tick the samples (box in the first column).",
+  "Mayor número de tripletas no-SAP consecutivas.": "Largest number of consecutive non-SAP triplets.",
+  "Mayús/Ctrl + clic: seleccionar varias filas": "Shift/Ctrl + click: select several rows",
+  "Media ± DE": "Mean ± SD",
+  "Media ± EE": "Mean ± SEM",
+  "Mediana (RIC)": "Median (IQR)",
+  "Medida": "Measure",
+  "Medidas": "Measures",
+  "Medidas de alternancia y locomoción de cada prueba (orden cronológico).": "Alternation and locomotion measures of each test (chronological order).",
+  "Medidas de alternancia y locomoción de cada prueba.": "Alternation and locomotion measures of each test.",
+  "Medidas elegidas": "Chosen measures",
+  "Medidas elegidas en «Valores», por grupo": "Measures chosen in «Values», by group",
+  "Medidas elegidas, por prueba": "Chosen measures, per test",
+  "Medidas por grupo": "Measures by group",
+  "Memoria espacial · nado\nun ratón por ensayo": "Spatial memory · swimming\none mouse per trial",
+  "Memoria espacial · nado un ratón por ensayo": "Spatial memory · swimming one mouse per trial",
+  "Mes de tratamiento": "Treatment month",
+  "Minuto": "Minute",
+  "Minuto de la prueba": "Test minute",
+  "Mismo largo en los 3 brazos": "Same length in the 3 arms",
+  "Mostrar cuadrícula y etiquetas": "Show grid and labels",
+  "Mostrar las filas con:": "Show the rows with:",
+  "Mostrar todas": "Show all",
+  "Mover juntas las esquinas compartidas": "Move shared corners together",
+  "Mover solo un piso (verde)": "Move only a floor (green)",
+  "Mover todo el aparato": "Move the whole apparatus",
+  "Mover una esquina": "Move a corner",
+  "Muestra": "Sample",
+  "Muestras": "Samples",
+  "Muestras (casilla o barra espaciadora = marcar · clic o flechas = moverse · Enter = guardar)": "Samples (box or space bar = tick · click or arrows = move · Enter = save)",
+  "Muestras de la sesión": "Session samples",
+  "Máx. fracción del ratón fuera del aparato antes de corregir/avisar": "Max. fraction of the mouse outside the apparatus before correcting/warning",
+  "Método": "Method",
+  "NO ANALIZADO: aparato no detectado": "NOT ANALYSED: apparatus not detected",
+  "Nariz": "Nose",
+  "Nariz (punta del eje mayor del lado de la cabeza), cabeza, centro del cuerpo, base y punta de la cola, a partir de la silueta del ratón.": "Nose (tip of the major axis on the head side), head, body centre, tail base and tail tip, from the mouse's silhouette.",
+  "Ninguna": "None",
+  "Ninguna de las muestras marcadas está validada.": "None of the ticked samples is validated.",
+  "Ninguno": "None",
+  "Ningún gráfico elegido (el informe PDF, si lo pide, incluye las figuras de cada prueba).": "No figure chosen (the PDF report, if requested, includes the figures of each test).",
+  "Ningún gráfico elegido (el informe PDF, si lo pide, incluye todas las figuras).": "No figure chosen (the PDF report, if requested, includes every figure).",
+  "Ningún gráfico elegido: el reporte global será el Excel de datos crudos (y el informe PDF sin figuras).": "No figure chosen: the global report will be the raw-data Excel workbook (and the PDF report without figures).",
+  "No": "No",
+  "No cambie los encabezados. Para agregar datos (p. ej., peso), agréguelos primero en la validación": "Do not change the headers. To add fields (e.g. weight), first add them in the validation",
+  "No existe ese dato.": "That field does not exist.",
+  "No hay datos agregados por el usuario. Los cinco datos base no se pueden quitar.": "There are no fields added by the user. The five base fields cannot be removed.",
+  "No hay una muestra anterior con datos.": "There is no previous sample with data.",
+  "No se agregaron videos nuevos (ya estaban en la sesión o no se encontraron videos).": "No new videos were added (they were already in the session or no videos were found).",
+  "No se encontraron videos (.mp4, .avi, .mov, .mkv).": "No videos were found (.mp4, .avi, .mov, .mkv).",
+  "No se pudieron generar los reportes; el detalle está en «Progreso».": "The reports could not be generated; the details are in «Progress».",
+  "No se pudieron leer los análisis:": "The analyses could not be read:",
+  "No se pudieron leer los análisis:\n": "The analyses could not be read:\n",
+  "No se pudieron leer los análisis: ": "The analyses could not be read: ",
+  "No se pudo detectar el aparato:": "The apparatus could not be detected:",
+  "No se pudo detectar el aparato:\n": "The apparatus could not be detected:\n",
+  "No se pudo detectar el aparato: ": "The apparatus could not be detected: ",
+  "Nombre de la sesión:": "Session name:",
+  "Nombre del nuevo dato (p. ej., Peso (g), Edad (meses), Lote):": "Name of the new field (e.g. Weight (g), Age (months), Batch):",
+  "Nombre del nuevo dato (p. ej., Peso (g), Lote):": "Name of the new field (e.g. Weight (g), Batch):",
+  "Nota": "Note",
+  "Nueva sesión": "New session",
+  "N°": "No.",
+  "N° de entrada": "Entry no.",
+  "Número\nde animal": "Animal\nnumber",
+  "Número de animal": "Animal number",
+  "Número de ensayo": "Trial number",
+  "Número de entrada": "Entry number",
+  "Número de tripletas SAP consecutivas sin interrupción.": "Number of consecutive SAP triplets without interruption.",
+  "Observaciones": "Notes",
+  "Observaciones y problemas": "Notes and problems",
+  "Observaciones y referencias": "Notes and references",
+  "Observaciones: ninguna": "Notes: none",
+  "Ocupación del centro del cuerpo en el laberinto normalizado (A arriba, B abajo a la izquierda, C abajo a la derecha); cada animal aporta su mapa normalizado a la duración analizada; misma escala de color en todos los paneles (azul oscuro = nada → rojo = máximo). La línea discontinua marca el triángulo central.": "Occupancy of the body centre on the normalised maze (A top, B bottom left, C bottom right); each animal contributes its map normalised to the analysed duration; same colour scale in all panels (dark blue = none → red = maximum). The dashed line marks the central triangle.",
+  "Ocupación promedio del centro del cuerpo de cada grupo en el laberinto normalizado, con la misma escala de color en todos los paneles.": "Mean occupancy of the body centre of each group on the normalised maze, with the same colour scale in every panel.",
+  "Ocupación promedio del centro del cuerpo de cada grupo en el laberinto normalizado, con la misma escala de color en todos los paneles.  (clic en la imagen para ampliar)": "Mean occupancy of the body centre of each group on the normalised maze, with the same colour scale in every panel.  (click the image to enlarge)",
+  "Omitir (sin validar)": "Skip (not validated)",
+  "Omitir copias de la misma prueba en otro formato (p. ej. AVI exportados)": "Skip copies of the same test in another format (e.g. exported AVI files)",
+  "Omitir videos ya analizados en la carpeta de resultados": "Skip videos already analysed in the results folder",
+  "Opciones del análisis de esta sesión; se guardan con la sesión y quedan registradas en los resultados.": "Analysis options of this session; they are saved with the session and recorded in the results.",
+  "Oscuro": "Dark",
+  "P_repetir_giro": "P_repeat_turn",
+  "Para cada video se estima el fondo (mediana), se localiza el aserrín con el índice de amarillez (Otsu por video; si falla se prueban balance de blancos y brillo), y se ajusta una Y: centro, ángulos, media-anchura (hw) y largo (L) de brazo. El umbral del ratón es el 30% del gris del aserrín, y la luz se normaliza fotograma a fotograma. Ajuste = contraste del aserrín dentro vs. fuera de la Y (&lt;0.6 = dudoso).": "For each video the background (median) is estimated, the bedding is located with the yellowness index (Otsu per video; if that fails, white balance and brightness are tried), and a Y is fitted: centre, angles, half-width (hw) and length (L) of the arm. The mouse threshold is 30% of the bedding grey, and the light is normalised frame by frame. Fit = bedding contrast inside vs outside the Y (&lt;0.6 = doubtful).",
+  "Para cada video se estima el fondo (mediana), se localiza el aserrín con el índice de amarillez (Otsu por video; si falla se prueban balance de blancos y brillo), y se ajusta una Y: centro, ángulos, media-anchura (hw) y largo (L) de brazo. El umbral del ratón es el 30% del gris del aserrín, y la luz se normaliza fotograma a fotograma. Ajuste = contraste del aserrín dentro vs. fuera de la Y (<0.6 = dudoso).": "For each video the background (median) is estimated, the bedding is located with the yellowness index (Otsu per video; if that fails, white balance and brightness are tried), and a Y is fitted: centre, angles, half-width (hw) and length (L) of the arm. The mouse threshold is 30% of the bedding grey, and the light is normalised frame by frame. Fit = bedding contrast inside vs outside the Y (<0.6 = doubtful).",
+  "Parámetros avanzados": "Advanced parameters",
+  "Patrones de exploración de los brazos": "Arm exploration patterns",
+  "Permanencia en el brazo (s)": "Time in the arm (s)",
+  "Permanencia media en un brazo (s)": "Mean time spent in an arm (s)",
+  "Pisos desde los bordes": "Floors from the edges",
+  "Plantilla de lista…": "List template…",
+  "Plantilla guardada: llénela (una fila por animal), guárdela e impórtela con «Importar lista de animales…».": "Template saved: fill it in (one row per animal), save it and import it with «Import animal list…».",
+  "Plantilla:": "Template:",
+  "Por prueba: fotograma del video con las zonas de los brazos y los puntos del cuerpo, trayectoria coloreada por el tiempo y mapas de calor del centro del cuerpo y de la nariz.": "Per test: video frame with the arm zones and the body points, trajectory coloured by time and heat maps of the body centre and of the nose.",
+  "Por prueba: fotograma del video con las zonas de los brazos y los puntos del cuerpo, trayectoria coloreada por el tiempo y mapas de calor del centro del cuerpo y de la nariz.  (clic en la imagen para ampliar)": "Per test: video frame with the arm zones and the body points, trajectory coloured by time and heat maps of the body centre and of the nose.  (click the image to enlarge)",
+  "Por prueba: zona ocupada con cada entrada y su tripleta, alternancia acumulada, % del cuerpo dentro de cada brazo y distancia por minuto.": "Per test: occupied zone with each entry and its triplet, cumulative alternation, % of the body inside each arm and distance per minute.",
+  "Por prueba: zona ocupada con cada entrada y su tripleta, alternancia acumulada, % del cuerpo dentro de cada brazo y distancia por minuto.  (clic en la imagen para ampliar)": "Per test: occupied zone with each entry and its triplet, cumulative alternation, % of the body inside each arm and distance per minute.  (click the image to enlarge)",
+  "Porcentaje de pruebas de cada grupo con cada estrategia de exploración y con cada primer brazo visitado.": "Percentage of tests of each group with each exploration strategy and with each first arm visited.",
+  "Porcentaje de pruebas de cada grupo con cada estrategia de exploración y con cada primer brazo visitado.  (clic en la imagen para ampliar)": "Percentage of tests of each group with each exploration strategy and with each first arm visited.  (click the image to enlarge)",
+  "Porcentaje de tripletas SAP (tres brazos distintos), AAR (regreso al brazo alterno) y SAR (regreso al mismo brazo) de cada grupo.": "Percentage of SAP (three different arms), AAR (return to the alternate arm) and SAR (return to the same arm) triplets in each group.",
+  "Porcentaje de tripletas SAP (tres brazos distintos), AAR (regreso al brazo alterno) y SAR (regreso al mismo brazo) de cada grupo.  (clic en la imagen para ampliar)": "Percentage of SAP (three different arms), AAR (return to the alternate arm) and SAR (return to the same arm) triplets in each group.  (click the image to enlarge)",
+  "Porcentaje del cuerpo sin la cola": "Percentage of the body without the tail",
+  "Postura y exploración": "Posture and exploration",
+  "Postura y exploración (puntos del cuerpo)": "Posture and exploration (body points)",
+  "Postura y exploración por prueba": "Posture and exploration per test",
+  "Posturas estiradas": "Stretched postures",
+  "Posturas estiradas (evaluación de riesgo)": "Stretched postures (risk assessment)",
+  "Posturas estiradas (evaluación de riesgo) (estimación)": "Stretched postures (risk assessment) (estimate)",
+  "Predetección del aparato por carpeta…": "Apparatus pre-detection per folder…",
+  "Predetección del aparato por video": "Apparatus pre-detection per video",
+  "Preparando…": "Preparing…",
+  "Primer brazo visitado": "First arm visited",
+  "Primer brazo visitado (n = ensayos)": "First arm visited (n = trials)",
+  "Primer brazo visitado (n = pruebas)": "First arm visited (n = tests)",
+  "Probabilidad de obtener por azar un SAP igual o mayor, barajando los giros del propio animal (conserva el sesgo, destruye el orden). Con 15-35 entradas por animal la potencia individual es baja: úsese sobre todo a nivel de grupo.": "Probability of obtaining by chance an equal or higher SAP, shuffling the animal's own turns (keeps the bias, destroys the order). With 15-35 entries per animal the individual power is low: use it mainly at group level.",
+  "Probabilidad de repetir el giro anterior (derecha tras derecha o izquierda tras izquierda).": "Probability of repeating the previous turn (right after right or left after left).",
+  "Procesamiento de los videos": "Video processing",
+  "Programa independiente con el módulo de laberinto en Y de ABRIL.": "Standalone program with the Y-maze module of ABRIL.",
+  "Progreso": "Progress",
+  "Proporción de giros a la derecha": "Proportion of right turns",
+  "Proporción de giros a la derecha (0.5 = sin sesgo). Fuerza = |sesgo − 0.5| × 2 (0 = ninguno, 1 = siempre el mismo giro). Si un video estuviera espejado, derecha/izquierda se invierten; la fuerza no cambia.": "Proportion of right turns (0.5 = no bias). Strength = |bias − 0.5| × 2 (0 = none, 1 = always the same turn). If a video were mirrored, right/left are swapped; the strength does not change.",
+  "Prueba": "Test",
+  "Prueba conductual (haga clic en una)": "Behavioural test (click one)",
+  "Pruebas": "Tests",
+  "Pruebas (formato largo)": "Tests (long format)",
+  "Pruebas incluidas": "Tests included",
+  "Punta de la cola": "Tail tip",
+  "Quitar": "Remove",
+  "Quitar filtros": "Remove filters",
+  "Racha máxima de alternancias": "Longest alternation run",
+  "Ratón detectado": "Mouse detected",
+  "Ratón erguido: la distancia cabeza–base de la cola baja a &lt; 62 % de su valor típico en locomoción y la silueta se reduce, sin desplazarse (≥ 0.3 s). Estimación a partir de la vista cenital.": "Mouse upright: the head–tail base distance drops to &lt; 62 % of its typical value in locomotion and the silhouette shrinks, without moving (≥ 0.3 s). Estimate from the top view.",
+  "Ratón erguido: la distancia cabeza–base de la cola baja a &lt; 62 % de su valor típico en locomoción y la silueta se reduce, sin desplazarse (≥ 0.3 s). Estimación a partir de la vista cenital. Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "Mouse upright: the head–tail base distance drops to &lt; 62 % of its typical value in locomotion and the silhouette shrinks, without moving (≥ 0.3 s). Estimate from the top view. Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "Ratón erguido: la distancia cabeza–base de la cola baja a < 62 % de su valor típico en locomoción y la silueta se reduce, sin desplazarse (≥ 0.3 s). Estimación a partir de la vista cenital.": "Mouse upright: the head–tail base distance drops to < 62 % of its typical value in locomotion and the silhouette shrinks, without moving (≥ 0.3 s). Estimate from the top view.",
+  "Ratón erguido: la distancia cabeza–base de la cola baja a < 62 % de su valor típico en locomoción y la silueta se reduce, sin desplazarse (≥ 0.3 s). Estimación a partir de la vista cenital. Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.": "Mouse upright: the head–tail base distance drops to < 62 % of its typical value in locomotion and the silhouette shrinks, without moving (≥ 0.3 s). Estimate from the top view. Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer.",
+  "Recalcula los pisos verdes reduciendo cada borde amarillo hacia el punto principal de la cámara (estimado en la detección) por el factor de perspectiva s (piso / borde).": "Recomputes the green floors by shrinking each yellow edge towards the camera's principal point (estimated in the detection) by the perspective factor s (floor / edge).",
+  "Recorrido de la nariz (m)": "Nose path (m)",
+  "Recorrido de la nariz (m) (estimación)": "Nose path (m) (estimate)",
+  "Recorrido de la nariz: distancia recorrida por el punto de la nariz. Exploración con la nariz estando quieto: recorrido de la nariz mientras el cuerpo está inmóvil (cm). Estimación no validada: depende de la detección de la nariz, la cabeza y la cola en la vista cenital y no se ha comparado con un observador.": "Nose path: distance travelled by the nose point. Nose exploration while still: nose path while the body is immobile (cm). Unvalidated estimate: depends on detecting the nose, head and tail in the top view; it has not been compared with a human observer.",
+  "Rectitud de la trayectoria": "Trajectory straightness",
+  "Rectitud: distancia neta / distancia recorrida en episodios de locomoción ≥ 10 cm (1 = línea recta). Sinuosidad: cambio de dirección medio por cm (trayectoria remuestreada cada 2 cm).": "Straightness: net distance / distance travelled in locomotion episodes ≥ 10 cm (1 = straight line). Sinuosity: mean change of direction per cm (trajectory resampled every 2 cm).",
+  "Reentradas al mismo brazo": "Re-entries into the same arm",
+  "Referencias": "References",
+  "Regreso al brazo alterno: la tercera entrada repite el brazo de la primera (p. ej. A-B-A).": "Alternate arm return: the third entry repeats the arm of the first (e.g. A-B-A).",
+  "Regreso al brazo alterno: la tercera entrada repite el brazo de la primera (p. ej. A-B-A). Término de Wall y Messier (2002); en ABRIL-YMaze se expresa como % de las tripletas (SAP + AAR + SAR = 100 %), no como % del total de entradas como en ese trabajo, por lo que los valores no son directamente comparables.": "Alternate arm return: the third entry repeats the arm of the first (e.g. A-B-A). Term from Wall and Messier (2002); in ABRIL-YMaze it is expressed as % of triplets (SAP + AAR + SAR = 100 %), not as % of total entries as in that work, so the values are not directly comparable.",
+  "Regreso al mismo brazo: dos entradas consecutivas al mismo brazo (p. ej. A-A-B).": "Same arm return: two consecutive entries into the same arm (e.g. A-A-B).",
+  "Regreso al mismo brazo: dos entradas consecutivas al mismo brazo dentro de la tripleta (p. ej. A-A-B o A-B-B). Término de Wall y Messier (2002); en ABRIL-YMaze se expresa como % de las tripletas (ver AAR).": "Same arm return: two consecutive entries into the same arm within the triplet (e.g. A-A-B or A-B-B). Term from Wall and Messier (2002); in ABRIL-YMaze it is expressed as % of triplets (see AAR).",
+  "Regresos (vaivén)": "Returns (back and forth)",
+  "Reporte generado a partir de resultados guardados (análisis interrumpido).": "Report generated from saved results (interrupted analysis).",
+  "Reporte global (por grupo)": "Global report (by group)",
+  "Reporte global (por grupo) y por animal": "Global report (by group) and per animal",
+  "Reporte global (tabla dinámica)": "Global report (pivot table)",
+  "Reportes": "Reports",
+  "Reportes generados": "Reports generated",
+  "Reportes individuales (por animal)": "Individual reports (per animal)",
+  "Reportes individuales (una carpeta por animal)": "Individual reports (one folder per animal)",
+  "Resolución": "Resolution",
+  "Restablecer detección automática": "Reset automatic detection",
+  "Restaurar la detección automática": "Restore the automatic detection",
+  "Restaurar valores calibrados": "Restore calibrated values",
+  "Restaurar valores predeterminados": "Restore default values",
+  "Resultados": "Results",
+  "Resultados actualizados con los datos validados de los sujetos.": "Results updated with the validated subject data.",
+  "Resultados por prueba": "Results by test",
+  "Resultados y Excel actualizados con los datos validados de los sujetos.": "Results and Excel updated with the validated subject data.",
+  "Resumen": "Summary",
+  "Resumen de las pruebas": "Summary of the tests",
+  "Resumen del grupo:": "Group summary:",
+  "Revisar": "Check",
+  "Revise que los valores numéricos sean válidos.": "Check that the numeric values are valid.",
+  "Revise que todos los parámetros sean números válidos.": "Check that all parameters are valid numbers.",
+  "Revise:\n•": "Check:\n•",
+  "Revise:\n• ": "Check:\n• ",
+  "Revise: •": "Check: •",
+  "Revise: • ": "Check: • ",
+  "SAP": "SAP",
+  "SAP (%)": "SAP (%)",
+  "SAP / AAR / SAR (%)": "SAP / AAR / SAR (%)",
+  "SAP = A-B-C; AAR = A-B-A; SAR = A-A. Circuito = giros iguales seguidos (DDDD: recorre la Y en círculo).\nVaivén = giros alternados (DIDI: va y viene entre dos brazos). Definiciones completas en la hoja Glosario del Excel.": "SAP = A-B-C; AAR = A-B-A; SAR = A-A. Circuit = repeated identical turns (DDDD: goes round the Y in a circle).\nBack-and-forth = alternating turns (DIDI: goes back and forth between two arms). Full definitions in the Glossary sheet of the Excel file.",
+  "SAP = A-B-C; AAR = A-B-A; SAR = A-A. Circuito = giros iguales seguidos (DDDD: recorre la Y en círculo). Vaivén = giros alternados (DIDI: va y viene entre dos brazos). Definiciones completas en la hoja Glosario del Excel.": "SAP = A-B-C; AAR = A-B-A; SAR = A-A. Circuit = repeated identical turns (DDDD: goes round the Y in a circle). Back-and-forth = alternating turns (DIDI: goes back and forth between two arms). Full definitions in the Glossary sheet of the Excel file.",
+  "SAP = tres brazos distintos (alternancia); AAR = regreso al brazo alterno (A-B-A); SAR = regreso al mismo brazo (A-A). Media de los animales de cada grupo.": "SAP = three different arms (alternation); AAR = alternate arm return (A-B-A); SAR = same arm return (A-A). Mean of the animals of each group.",
+  "SAP esperado por el sesgo de giro (%)": "SAP expected from the turn bias (%)",
+  "SAP observado (%)": "Observed SAP (%)",
+  "SAP observado − SAP esperado por sesgo (puntos porcentuales). &gt; 0: alterna más de lo que explica su sesgo = memoria de trabajo (evita el brazo recién visitado). ≈ 0: la alternancia se explica por la estrategia de giro. &lt; 0: perseverativo / vaivén.": "Observed SAP − SAP expected from the bias (percentage points). &gt; 0: it alternates more than its bias explains = working memory (it avoids the arm just visited). ≈ 0: the alternation is explained by the turn strategy. &lt; 0: perseverative / back-and-forth.",
+  "SAP observado − SAP esperado por sesgo (puntos porcentuales). > 0: alterna más de lo que explica su sesgo = memoria de trabajo (evita el brazo recién visitado). ≈ 0: la alternancia se explica por la estrategia de giro. < 0: perseverativo / vaivén.": "Observed SAP − SAP expected from the bias (percentage points). > 0: it alternates more than its bias explains = working memory (it avoids the arm just visited). ≈ 0: the alternation is explained by the turn strategy. < 0: perseverative / back-and-forth.",
+  "SAP · alternancia": "SAP · alternation",
+  "SAP_esperado_por_sesgo_pct": "SAP_expected_from_bias_pct",
+  "SAP_n": "SAP_n",
+  "SAR": "SAR",
+  "SAR regreso al mismo brazo": "SAR same arm return",
+  "SAR regreso al mismo brazo (%)": "SAR same arm return (%)",
+  "SAR · regreso al mismo brazo": "SAR · same arm return",
+  "SAR: regreso al mismo brazo (%)": "SAR: same arm return (%)",
+  "SAR_n": "SAR_n",
+  "SESIÓN": "SESSION",
+  "Salida: distancia al centro (× b)": "Exit: distance to the centre (× b)",
+  "Salir": "Exit",
+  "Se crea la carpeta &lt;ubicación&gt;/&lt;nombre&gt; con el archivo de la sesión y sus resultados.": "The folder &lt;location&gt;/&lt;name&gt; is created with the session file and its results.",
+  "Se crea la carpeta <ubicación>/<nombre> con el archivo de la sesión y sus resultados.": "The folder <location>/<name> is created with the session file and its results.",
+  "Se guardan en la carpeta de cada animal. El informe PDF individual, si lo pide, incluye siempre el curso de las pruebas, los mapas y el curso de cada prueba, más las comparaciones entre pruebas que marque.": "They are saved in each animal's folder. The individual PDF report, if requested, always includes the course of the tests, the maps and the course of each test, plus the comparisons between tests that you tick.",
+  "Se guardan en la carpeta de cada animal. El informe PDF individual, si lo pide, incluye siempre estas figuras, más los gráficos de la lista anterior que marque.": "They are saved in each animal's folder. The individual PDF report, if requested, always includes these figures, plus the figures of the list above that you tick.",
+  "Se guardan en la carpeta de cada animal. El informe PDF individual, si lo pide, incluye siempre todas las figuras.": "They are saved in each animal's folder. The individual PDF report, if requested, always includes every figure.",
+  "Se guardan solo los datos de cada video; el Excel, los gráficos y los informes se generan en «Reportes».": "Only each video's data are saved; the Excel file, figures and reports are generated in «Reports».",
+  "Se incluyen en la hoja «Gráficas» del Excel global, se guardan en la carpeta «graficos» y, si lo pide, van en el informe PDF. Un grupo por combinación de «Filas» y «Columnas».": "They are included in the «Gráficas» sheet of the global Excel workbook, saved in the «graficos» folder and, if requested, placed in the PDF report. One group per combination of «Rows» and «Columns».",
+  "Secuencia de brazos visitados en cada prueba.": "Sequence of arms visited in each test.",
+  "Secuencia de entradas": "Entry sequence",
+  "Secuencia de tripletas por animal": "Triplet sequence per animal",
+  "Secuencias de entradas": "Entry sequences",
+  "Secuencias de entradas por prueba": "Entry sequences per test",
+  "Seleccionar todo": "Select all",
+  "Seleccione una muestra": "Select a sample",
+  "Sesiones de trabajo": "Work sessions",
+  "Sesiones de trabajo: videos en orden de análisis, datos validados de cada sujeto y resultados acumulados.": "Work sessions: videos in analysis order, validated data of each subject and accumulated results.",
+  "Sesiones recientes": "Recent sessions",
+  "Sesión": "Session",
+  "Sesión de ABRIL": "ABRIL session",
+  "Sexo": "Sex",
+  "Sin figuras para esta prueba (no se encontraron sus datos cuadro a cuadro).": "No figures for this test (its frame-by-frame data were not found).",
+  "Sin metadatos": "No metadata",
+  "Sin observaciones.": "No notes.",
+  "Sin patrón": "No pattern",
+  "Sin ratón detectado en:": "No mouse detected in:",
+  "Sin validar": "Not validated",
+  "Sinuosidad (°/cm)": "Sinuosity (°/cm)",
+  "Software libre: puede usarse, estudiarse, modificarse y compartirse; las versiones modificadas": "Free software: it may be used, studied, modified and shared; modified versions",
+  "Solo en los reportes individuales": "Only in the individual reports",
+  "Sujeto / ensayo": "Subject / trial",
+  "Sujetos experimentales de esta muestra": "Experimental subjects of this sample",
+  "Sí": "Yes",
+  "Tema": "Theme",
+  "Terminado": "Finished",
+  "Terminado sin resultados": "Finished without results",
+  "Tiempo (s) por brazo": "Time (s) per arm",
+  "Tiempo A / B / C / centro (s)": "Time A / B / C / centre (s)",
+  "Tiempo analizado desde que el ratón queda en el laberinto (0.5 s después de que sale la mano del experimentador). 180 s = 3 min; 480 s = 8 min.": "Time analysed from when the mouse is left in the maze (0.5 s after the experimenter's hand leaves). 180 s = 3 min; 480 s = 8 min.",
+  "Tiempo con el cuerpo entre el brazo y el centro (s)": "Time with the body between the arm and the centre (s)",
+  "Tiempo de prueba (s)": "Test time (s)",
+  "Tiempo en el brazo A (s)": "Time in arm A (s)",
+  "Tiempo en el brazo B (s)": "Time in arm B (s)",
+  "Tiempo en el brazo C (s)": "Time in arm C (s)",
+  "Tiempo en el centro (s)": "Time in centre (s)",
+  "Tiempo inmóvil (s)": "Immobile time (s)",
+  "Todos": "All",
+  "Tracking automatizado de laberinto en Y": "Automated Y-maze tracking",
+  "Tratamiento": "Treatment",
+  "Tratamiento + sexo": "Treatment + sex",
+  "Tratamiento 1": "Treatment 1",
+  "Trayectoria del centro del cuerpo de cada animal (un color por animal) en el laberinto normalizado.": "Trajectory of the body centre of each animal (one colour per animal) on the normalised maze.",
+  "Trayectoria del centro del cuerpo de cada animal del grupo (un color por animal) en el laberinto normalizado.": "Trajectory of the body centre of each animal of the group (one colour per animal) on the normalised maze.",
+  "Trayectoria del centro del cuerpo de cada animal del grupo (un color por animal) en el laberinto normalizado.  (clic en la imagen para ampliar)": "Trajectory of the body centre of each animal of the group (one colour per animal) on the normalised maze.  (click the image to enlarge)",
+  "Trayectoria del centro del cuerpo de cada animal del grupo en el laberinto normalizado, con el mismo formato que en el reporte individual (color = tiempo de la prueba; ● inicio, ■ fin).": "Trajectory of the body centre of each animal of the group on the normalised maze, with the same format as in the individual report (colour = test time; ● start, ■ end).",
+  "Trayectoria del centro del cuerpo de cada animal del grupo, con el formato del reporte individual: color = tiempo de la prueba, ● inicio y ■ fin.": "Trajectory of the body centre of each animal of the group, in the format of the individual report: colour = test time, ● start and ■ end.",
+  "Trayectoria del centro del cuerpo de cada animal del grupo, con el formato del reporte individual: color = tiempo de la prueba, ● inicio y ■ fin.  (clic en la imagen para ampliar)": "Trajectory of the body centre of each animal of the group, in the format of the individual report: colour = test time, ● start and ■ end.  (click the image to enlarge)",
+  "Trayectoria del centro del cuerpo de cada prueba del animal en un solo panel (color = tiempo; ● inicio, ■ fin).": "Trajectory of the body centre of each test of the animal in one panel (colour = time; ● start, ■ end).",
+  "Trayectoria del centro del cuerpo de cada prueba del animal en un solo panel (color = tiempo; ● inicio, ■ fin).  (clic en la imagen para ampliar)": "Trajectory of the body centre of each test of the animal in one panel (colour = time; ● start, ■ end).  (click the image to enlarge)",
+  "Trayectorias por grupo": "Trajectories by group",
+  "Trayectorias por grupo · laberinto normalizado (A arriba)": "Trajectories by group · normalised maze (A at the top)",
+  "Trayectorias por grupo · laberinto normalizado · una línea por animal": "Trajectories by group · normalised maze · one line per animal",
+  "Trayectorias por prueba": "Trajectories per test",
+  "Trayectorias por prueba · laberinto normalizado (A arriba)": "Trajectories per test · normalised maze (A at the top)",
+  "Tripleta que cierra": "Triplet it closes",
+  "Tripleta que cierra cada entrada": "Triplet closed by each entry",
+  "Ubicación:": "Location:",
+  "Umbral ratón (fracción del gris del aserrín)": "Mouse threshold (fraction of the bedding grey level)",
+  "Un animal por video. Al agregar carpetas se buscan los videos también en sus subcarpetas (.mp4, .avi, .mov, .mkv). El orden de la lista es el orden de análisis y de los resultados; use ▲ ▼ para cambiarlo. Doble clic en un video = validar esa muestra.": "One animal per video. When folders are added, videos are also searched for in their subfolders (.mp4, .avi, .mov, .mkv). The order of the list is the order of analysis and of the results; use ▲ ▼ to change it. Double-click a video = validate that sample.",
+  "Una fila por animal. La primera columna (Número de animal) es la que se escribe en la validación;": "One row per animal. The first column (Animal number) is the one typed in the validation;",
+  "Una fila por prueba con el brazo de cada entrada (color) y la tripleta que cierra cada entrada, agrupadas por grupo.": "One row per test with the arm of each entry (colour) and the triplet each entry closes, grouped by group.",
+  "Una fila por prueba con el brazo de cada entrada (color) y la tripleta que cierra cada entrada, agrupadas por grupo.  (clic en la imagen para ampliar)": "One row per test with the arm of each entry (colour) and the triplet each entry closes, grouped by group.  (click the image to enlarge)",
+  "Una fila por prueba del animal con el brazo de cada entrada y la tripleta que cierra.": "One row per test of the animal with the arm of each entry and the triplet it closes.",
+  "Una fila por prueba del animal con el brazo de cada entrada y la tripleta que cierra.  (clic en la imagen para ampliar)": "One row per test of the animal with the arm of each entry and the triplet it closes.  (click the image to enlarge)",
+  "Una fila por prueba: color = brazo de cada entrada; debajo, la tripleta que cierra cada entrada.": "One row per test: colour = arm of each entry; below, the triplet that each entry closes.",
+  "Una sesión es un espacio de trabajo: guarda los videos de una prueba en el orden en que se agregan, los datos de cada sujeto y todos los resultados. Se pueden seguir agregando videos a la misma sesión y abrir otras sesiones para trabajar en paralelo.": "A session is a workspace: it keeps the videos of one test in the order they are added, the data of each subject and all the results. You can keep adding videos to the same session and open other sessions to work in parallel.",
+  "Unas 4 veces por segundo se busca al ratón en todo el cuadro. Si aparece fuera de la zona de rastreo (brazo más largo de lo detectado) o no camina centrado en los brazos (Y desplazada), la Y se corrige y el video se rastrea de nuevo; el % que queda fuera se reporta en Control de calidad.": "About 4 times per second the mouse is searched for in the whole frame. If it appears outside the tracking zone (arm longer than detected) or does not walk centred in the arms (shifted Y), the Y is corrected and the video is tracked again; the % left outside is reported in Quality control.",
+  "Uniformidad del uso de los brazos (1 = uso igual de los tres; 0 = un solo brazo).": "Evenness of arm use (1 = equal use of the three; 0 = a single arm).",
+  "Usar detección automática": "Use automatic detection",
+  "Uso de los brazos": "Arm use",
+  "Uso de los brazos por prueba": "Arm use per test",
+  "Uso de los brazos, postura y exploración (puntos del cuerpo).": "Arm use, posture and exploration (body points).",
+  "Vacío": "Empty",
+  "Vaivén repetitivo entre 2 brazos (n)": "Repetitive back-and-forth between 2 arms (n)",
+  "Valor:": "Value:",
+  "Valores (medidas; Ctrl+clic para elegir varias)": "Values (measures; Ctrl+click to choose several)",
+  "Variables": "Variables",
+  "Veces que una racha de alternancias se rompe; se indica si la rompió un AAR o un SAR.": "Times an alternation run is broken; it is noted whether an AAR or a SAR broke it.",
+  "Vehículo": "Vehicle",
+  "Velocidad en movimiento (cm/s)": "Speed while moving (cm/s)",
+  "Velocidad media (cm/s)": "Mean speed (cm/s)",
+  "Ver el análisis en tiempo real": "Watch the analysis in real time",
+  "Verificar el aparato: no analizar si no se detecta una Y completa y homogénea, y corregirla\nsi el rastreo encuentra al ratón fuera de ella (recomendado)": "Check the apparatus: do not analyse if a complete, even Y is not detected, and correct it\nif the tracking finds the mouse outside it (recommended)",
+  "Verificar el aparato: no analizar si no se detecta una Y completa y homogénea, y corregirla si el rastreo encuentra al ratón fuera de ella (recomendado)": "Check the apparatus: do not analyse if a complete, even Y is not detected, and correct it if the tracking finds the mouse outside it (recommended)",
+  "Versión": "Version",
+  "Versión de ABRIL": "ABRIL version",
+  "Video": "Video",
+  "Videos en paralelo:": "Videos in parallel:",
+  "Videos y análisis": "Videos and analysis",
+  "Vista del análisis": "Analysis view",
+  "Volver": "Back",
+  "Y reubicada: el ratón no caminaba centrado en los brazos": "Y relocated: the mouse did not walk centred in the arms",
+  "Y-MAZE": "Y-MAZE",
+  "Ya existe una sesión con ese nombre en esa carpeta:": "A session with that name already exists in that folder:",
+  "Ya existe una sesión con ese nombre en esa carpeta:\n": "A session with that name already exists in that folder:\n",
+  "Ya existe una sesión con ese nombre en esa carpeta: ": "A session with that name already exists in that folder: ",
+  "Zonas": "Zones",
+  "al escribirla, ABRIL llena sola las demás columnas de esa fila (sexo, cepa, genotipo, tratamiento…).": "when it is typed, ABRIL fills in the other columns of that row by itself (sex, strain, genotype, treatment…).",
+  "alt_min1_pct": "alt_min1_pct",
+  "alt_min2_pct": "alt_min2_pct",
+  "alt_min3_pct": "alt_min3_pct",
+  "alternancia_sobre_sesgo_pp": "alternation_above_bias_pp",
+  "ancho de brazo": "arm width",
+  "animal": "animal",
+  "animales o pruebas": "animals or tests",
+  "asomadas": "peeks",
+  "asomadas_A": "peeks_A",
+  "asomadas_B": "peeks_B",
+  "asomadas_C": "peeks_C",
+  "auto": "auto",
+  "azar": "chance",
+  "azar (2/9)": "chance (2/9)",
+  "barridos de cabeza": "head sweeps",
+  "base_cola_x_px": "tail_base_x_px",
+  "base_cola_y_px": "tail_base_y_px",
+  "cabeza_x_px": "head_x_px",
+  "cabeza_y_px": "head_y_px",
+  "caja": "box",
+  "calibrado (cuerpo completo dentro del brazo, ≈ 4 patas)": "calibrated (whole body inside the arm, ≈ 4 paws)",
+  "centro": "centre",
+  "cepa": "strain",
+  "circuitos_repetitivos_n": "repetitive_circuits_n",
+  "clic en un encabezado = filtrar esa columna": "click a heading = filter that column",
+  "concordancia_cola_cabeza": "tail_head_agreement",
+  "control del aparato": "apparatus check",
+  "cortado(s) por el borde del video": "cut by the edge of the video",
+  "criterio_entrada": "entry_criterion",
+  "cualquier resolución, cambios de luz y sombras), revisada en «Detección y validación».": "any resolution, changes of light and shadows), checked in «Detection and validation».",
+  "cuerpo en el centro": "body in the centre",
+  "curso de la prueba": "course of the test",
+  "dato agregado": "added field",
+  "de cada animal (pD² + pI²), prueba de permutación e índice IACG.": "turn bias (pR² + pL²), permutation test and IACG index.",
+  "deben conservar la autoría y distribuirse con su código bajo la misma licencia.": "must keep the authorship notice and be distributed with their source code under the same licence.",
+  "detección automática": "automatic detection",
+  "detección y validación": "detection and validation",
+  "detectados por color": "detected by colour",
+  "distancia_A_m": "distance_A_m",
+  "distancia_B_m": "distance_B_m",
+  "distancia_C_m": "distance_C_m",
+  "distancia_centro_m": "centre_distance_m",
+  "duracion_analizada_s": "analysed_duration_s",
+  "día": "day",
+  "en «Reportes» (individuales por animal y globales como tabla dinámica).": "in «Reports» (individual per animal and global as a pivot table).",
+  "entrada": "entry",
+  "entradas_min1": "entries_min1",
+  "entradas_min2": "entries_min2",
+  "entradas_min3": "entries_min3",
+  "entropia_brazos": "arm_entropy",
+  "episodio_inmovil_mas_largo_s": "longest_immobile_episode_s",
+  "escala": "scale",
+  "escala calibrada en cada video con el largo del brazo.": "scale calibrated in each video from the arm length.",
+  "escala_px_cm": "scale_px_cm",
+  "escriba para reemplazar": "type to replace",
+  "esperado solo por sesgo de giro": "expected from the turn bias alone",
+  "estiramientos_s": "stretches_s",
+  "estrategia": "strategy",
+  "estrategia de giro": "turn strategy",
+  "falta el número de animal": "the animal number is missing",
+  "fecha no válida (DD-MM-AAAA)": "invalid date (DD-MM-YYYY)",
+  "fin de la ventana de análisis": "end of the analysis window",
+  "fotograma": "frame",
+  "fotogramas": "frames",
+  "fuerza_sesgo_giro": "turn_bias_strength",
+  "genotipo": "genotype",
+  "geometría dudosa": "doubtful geometry",
+  "geometría tomada de otro video de la carpeta": "geometry taken from another video in the folder",
+  "giro_constante / circuitos_repetitivos": "constant_turn / repetitive_circuits",
+  "giro_constante_max": "max_constant_turn",
+  "giros": "turns",
+  "giros ≥ 90° / regresos": "turns ≥ 90° / returns",
+  "grupo": "group",
+  "incluir": "include",
+  "informe PDF": "PDF report",
+  "inicio_prueba_s": "test_start_s",
+  "inmovilidad": "immobility",
+  "instantánea, trayectoria y mapas de calor": "snapshot, trajectory and heat maps",
+  "insuficiente": "insufficient",
+  "interrupciones": "interruptions",
+  "interrupciones_n": "interruptions_n",
+  "interrupciones_por_AAR": "interruptions_by_AAR",
+  "interrupciones_por_SAR": "interruptions_by_SAR",
+  "largo del cuerpo": "body length",
+  "largo_cabeza_base_cola_cm": "head_tail_base_length_cm",
+  "levantamientos": "rearings",
+  "manual": "manual",
+  "marcado como vacío": "marked as empty",
+  "media ± DE": "mean ± SD",
+  "media ± de": "mean ± SD",
+  "media ± ee": "mean ± SEM",
+  "mediana (ric)": "median (IQR)",
+  "medicion en paralelo: entradas y alternancia al final": "parallel measurement: entries and alternation at the end",
+  "memoria": "memory",
+  "metodo_escala": "scale_method",
+  "motivos_frecuentes": "frequent_motifs",
+  "n (animales)": "n (animals)",
+  "n (pruebas)": "n (tests)",
+  "n_rachas_alternancia": "n_alternation_runs",
+  "n_tripletas": "n_triplets",
+  "nariz_x_px": "nose_x_px",
+  "nariz_y_px": "nose_y_px",
+  "no se detectó la mano: inicio = primera detección": "the hand was not detected: start = first detection",
+  "no se detectó una Y completa y homogénea (": "a complete, even Y was not detected (",
+  "no se pudieron leer fotogramas del video": "no frames could be read from the video",
+  "no se pudo leer el video": "the video could not be read",
+  "no se pudo medir el ancho de los tres brazos": "the width of the three arms could not be measured",
+  "origen_geometria": "geometry_source",
+  "p_permutacion": "p_permutation",
+  "par_vaiven_dominante": "dominant_back_and_forth_pair",
+  "pared del extremo": "end wall",
+  "pared del extremo (mediana)": "end wall (median)",
+  "pct_cola_visible": "pct_tail_visible",
+  "pct_cuerpo_A": "pct_body_A",
+  "pct_cuerpo_al_entrar_min": "pct_body_at_entry_min",
+  "pct_fotogramas_con_puntos": "pct_frames_with_points",
+  "pct_fotogramas_detectados": "pct_frames_detected",
+  "pct_giros_derecha": "pct_right_turns",
+  "pct_inmovil_en_A": "pct_immobile_in_A",
+  "pct_inmovil_en_B": "pct_immobile_in_B",
+  "pct_inmovil_en_C": "pct_immobile_in_C",
+  "pct_inmovil_en_centro": "pct_immobile_in_centre",
+  "pct_recuperacion_inmediata": "pct_immediate_recovery",
+  "perseverativo / vaivén": "perseverative / back-and-forth",
+  "por brazo": "by arm",
+  "posturas estiradas": "stretched postures",
+  "preparando…": "preparing…",
+  "prueba": "test",
+  "punta_cola_x_px": "tail_tip_x_px",
+  "punta_cola_y_px": "tail_tip_y_px",
+  "puntos del cuerpo": "body points",
+  "racha_alternancias": "alternation_run",
+  "racha_alternancias_media": "mean_alternation_run",
+  "racha_errores_max": "max_error_run",
+  "ratón no detectado en &gt;5% de fotogramas": "mouse not detected in &gt;5% of frames",
+  "ratón no detectado en >5% de fotogramas": "mouse not detected in >5% of frames",
+  "recorrido y exploración con la nariz": "nose path and nose exploration",
+  "rectitud / sinuosidad": "straightness / sinuosity",
+  "reporte global": "global report",
+  "reporte individual": "individual report",
+  "reportes individuales": "individual reports",
+  "resultados.jsonl no contiene videos terminados.": "resultados.jsonl contains no finished videos.",
+  "revisar": "check",
+  "secuencia": "sequence",
+  "sesgo_giro_derecha / fuerza_sesgo_giro": "right_turn_bias / turn_bias_strength",
+  "sexo": "sex",
+  "sin corrección": "no correction",
+  "sin dato": "no data",
+  "sin entradas: el ratón se detectó, pero no salió de la zona central (animal inmóvil), verifique en el video de control": "no entries: the mouse was detected but did not leave the central zone (immobile animal); check the control video",
+  "sin lista: genere la plantilla, llénela en Excel (una fila por animal) e impórtela": "no list: generate the template, fill it in Excel (one row per animal) and import it",
+  "sin muestras": "no samples",
+  "sin patrón": "no pattern",
+  "sin patrón claro": "no clear pattern",
+  "sin validar": "not validated",
+  "solo sesgo de giro": "turn bias only",
+  "sujetos o ensayos": "subjects or trials",
+  "sí": "yes",
+  "sí (ver Excel)": "yes (see Excel)",
+  "tiempo de prueba (s)": "test time (s)",
+  "tiempo_cuerpo50_A_s": "time_body50_A_s",
+  "tiempo_cuerpo50_B_s": "time_body50_B_s",
+  "tiempo_cuerpo50_C_s": "time_body50_C_s",
+  "tiempo_inmovil_A_s": "immobile_time_A_s",
+  "tiempo_inmovil_B_s": "immobile_time_B_s",
+  "tiempo_inmovil_C_s": "immobile_time_C_s",
+  "tiempo_inmovil_centro_s": "immobile_time_centre_s",
+  "tiempo_meses": "treatment_months",
+  "tiempo_prueba_s": "test_time_s",
+  "tiempo_s": "time_s",
+  "tratamiento": "treatment",
+  "tripletas": "triplets",
+  "vaiven / vaiven_repetitivo": "back_and_forth / repetitive_back_and_forth",
+  "vaiven_max": "max_back_and_forth",
+  "vaiven_repetitivo_n": "repetitive_back_and_forth_n",
+  "validada": "validated",
+  "verificación con el rastreo": "check with the tracking",
+  "video (ancho/largo de la carpeta)": "video (width/length of the folder)",
+  "zona": "zone",
+  "zona de memoria (≥ +10 pp sobre lo esperado)": "memory zone (≥ +10 pp above expected)",
+  "zonas": "zones",
+  "zonas de los brazos": "arm zones",
+  "·  clic en un encabezado = filtrar esa columna": "·  click a heading = filter that column",
+  "·  esta muestra ya estaba validada": "·  this sample was already validated",
+  "· % de animales (n = pruebas)": "· % of animals (n = tests)",
+  "· curso de la prueba": "· course of the test",
+  "· instantánea, trayectoria y mapas de calor": "· snapshot, trajectory and heat maps",
+  "¿Alternancia por memoria o por estrategia de giro?": "Alternation from memory or from a turn strategy?",
+  "¿Cargar estos resultados en la pestaña «Análisis de resultados» para asignar grupos y generar informes, mapas de calor y trayectorias?": "Load these results in the «Results analysis» tab to assign groups and generate reports, heat maps and trajectories?",
+  "¿Continuar de todos modos?": "Continue anyway?",
+  "¿Descartar el ajuste de esta muestra y usar la detección automática?": "Discard this sample's adjustment and use the automatic detection?",
+  "¿Descartar el ajuste manual de esta muestra y usar la detección automática?": "Discard this sample's manual adjustment and use the automatic detection?",
+  "¿FASE?": "PHASE?",
+  "¿Validar de todos modos?": "Validate anyway?",
+  "Área ratón": "Mouse area",
+  "Índice de Alternancia Corregido por Giro = (SAP observado − SAP esperado por el sesgo de giro) / (100 − SAP esperado). 1 = memoria de trabajo (alterna todo lo posible más allá de su sesgo), 0 = la alternancia se explica por el sesgo de giro, &lt; 0 = perseverante. Normalización tipo kappa (Cohen 1960); motivación: Bak et al. 2017, Behav Brain Res 320:219–224. Requiere ≥ 10 tripletas.": "Turn-Corrected Alternation Index (IACG) = (observed SAP − SAP expected from the turn bias) / (100 − expected SAP). 1 = working memory (alternates as much as possible beyond its bias), 0 = the alternation is explained by the turn bias, &lt; 0 = perseverative. Kappa-type normalisation (Cohen 1960); motivation: Bak et al. 2017, Behav Brain Res 320:219–224. Requires ≥ 10 triplets.",
+  "Índice de Alternancia Corregido por Giro = (SAP observado − SAP esperado por el sesgo de giro) / (100 − SAP esperado). 1 = memoria de trabajo (alterna todo lo posible más allá de su sesgo), 0 = la alternancia se explica por el sesgo de giro, &lt; 0 = perseverante. Índice propio de ABRIL-YMaze, con normalización tipo kappa (Cohen, 1960). Motivación: Bak et al. (2017) mostraron que la preferencia de giro eleva el % de alternancia; ellos proponen otra corrección (la entropía de la alternancia espontánea). Requiere ≥ 10 tripletas.": "Turn-Corrected Alternation Index = (observed SAP − SAP expected from the turn bias) / (100 − expected SAP). 1 = working memory (alternates as much as possible beyond its bias), 0 = alternation explained by the turn bias, &lt; 0 = perseverative. ABRIL-YMaze's own index, with a kappa-type normalisation (Cohen, 1960). Motivation: Bak et al. (2017) showed that turn preference raises the % alternation; they propose a different correction (the entropy of spontaneous alternation). Requires ≥ 10 triplets.",
+  "Índice de Alternancia Corregido por Giro = (SAP observado − SAP esperado por el sesgo de giro) / (100 − SAP esperado). 1 = memoria de trabajo (alterna todo lo posible más allá de su sesgo), 0 = la alternancia se explica por el sesgo de giro, < 0 = perseverante. Normalización tipo kappa (Cohen 1960); motivación: Bak et al. 2017, Behav Brain Res 320:219–224. Requiere ≥ 10 tripletas.": "Turn-Corrected Alternation Index (IACG) = (observed SAP − SAP expected from the turn bias) / (100 − expected SAP). 1 = working memory (alternates as much as possible beyond its bias), 0 = the alternation is explained by the turn bias, < 0 = perseverative. Kappa-type normalisation (Cohen 1960); motivation: Bak et al. 2017, Behav Brain Res 320:219–224. Requires ≥ 10 triplets.",
+  "Índice de Alternancia Corregido por Giro = (SAP observado − SAP esperado por el sesgo de giro) / (100 − SAP esperado). 1 = memoria de trabajo (alterna todo lo posible más allá de su sesgo), 0 = la alternancia se explica por el sesgo de giro, < 0 = perseverante. Índice propio de ABRIL-YMaze, con normalización tipo kappa (Cohen, 1960). Motivación: Bak et al. (2017) mostraron que la preferencia de giro eleva el % de alternancia; ellos proponen otra corrección (la entropía de la alternancia espontánea). Requiere ≥ 10 tripletas.": "Turn-Corrected Alternation Index = (observed SAP − SAP expected from the turn bias) / (100 − expected SAP). 1 = working memory (alternates as much as possible beyond its bias), 0 = alternation explained by the turn bias, < 0 = perseverative. ABRIL-YMaze's own index, with a kappa-type normalisation (Cohen, 1960). Motivation: Bak et al. (2017) showed that turn preference raises the % alternation; they propose a different correction (the entropy of spontaneous alternation). Requires ≥ 10 triplets.",
+  "Índice de habituación": "Habituation index",
+  "Índice de habituación (último / primer minuto)": "Habituation index (last / first minute)",
+  "Última apertura": "Last opened",
+  "índice de habituación": "habituation index",
+  "— AJUSTADOS A MANO en": "— ADJUSTED BY HAND in",
+  "• % alternancia = tripletas de tres brazos distintos / (entradas − 2) × 100.": "• % alternation = triplets of three different arms / (entries − 2) × 100.",
+  "• Brazos: A = arriba (en Y invertida, arriba-izquierda); B y C en sentido antihorario.": "• Arms: A = top (in an inverted Y, top-left); B and C counter-clockwise.",
+  "• Detección automática del aparato en cada video (base blanca o negra, Y normal o invertida,": "• Automatic detection of the apparatus in each video (white or black base, normal or inverted Y,",
+  "• Entrada a brazo: cuerpo completo (sin la cola) dentro, ≈ 4 patas; salida al regresar al centro.": "• Arm entry: whole body (without the tail) inside, ≈ 4 paws; exit on returning to the centre.",
+  "• Inicio de la prueba: 0.5 s después de que la mano del experimentador sale del laberinto.": "• Test start: 0.5 s after the experimenter's hand leaves the maze.",
+  "• Locomoción: distancia (m), velocidad e inmovilidad, total y por zona (A, B, C, centro);": "• Locomotion: distance (m), speed and immobility, total and by zone (A, B, C, centre);",
+  "• Mapas de calor y trayectorias por video y por grupo en un laberinto normalizado.": "• Heat maps and trajectories per video and by group on a normalised maze.",
+  "• Memoria vs estrategia de giro: alternancia observada frente a la esperada por el sesgo de giro": "• Memory vs turn strategy: observed alternation against the alternation expected from each animal's",
+  "• Patrones: SAP/AAR/SAR, rachas de alternancia y sus interrupciones, giros, circuitos y vaivén.": "• Patterns: SAP/AAR/SAR, alternation runs and their interruptions, turns, circuits and back-and-forth.",
+  "• Vista en tiempo real: muestra cada video mientras se analiza, con conteo preliminar.": "• Real-time view: shows each video while it is analysed, with a preliminary count.",
+  "↑ ↓ ← →  moverse": "↑ ↓ ← →  move",
+  "↑ ↓ ← →  moverse   ·   escriba para reemplazar   ·   Enter  guarda y baja   ·   Esc  descarta   ·   F2  editar dentro del texto": "↑ ↓ ← →  move   ·   type to replace   ·   Enter  saves and moves down   ·   Esc  discards   ·   F2  edit inside the text",
+  "▶  Iniciar análisis": "▶  Start analysis",
+  "▸  Gráficos disponibles y ejemplos": "▸  Figures available and examples",
+  "✓  Validar las marcadas": "✓  Validate the ticked ones",
+  "✗  Marcadas como sin validar": "✗  Mark as not validated",
+  "✥  Ajustar agua, Target y orientación…": "✥  Adjust water, Target and orientation…",
+  "✥  Preparando el editor…": "✥  Preparing the editor…",
+  "⬚  Preparando el editor…": "⬚  Preparing the editor…",
+  "＋  Nueva sesión…": "＋  New session…",
+  "＋ Añadir": "＋ Add",
+  "＋ Añadir dato…": "＋ Add field…",
+  "－ Quitar el seleccionado": "－ Remove the selected one"
+ },
+ "plantillas": [
+  [
+   "\n\nAtención: en {0} muestras la detección automática difiere bastante del aparato que se copiará (¿se movió la cámara o el laberinto?):\n{1}\nRevise esas muestras antes de validarlas.",
+   "\n\nWarning: in {0} samples the automatic detection differs considerably from the apparatus that will be copied (did the camera or the maze move?):\n{1}\nCheck those samples before validating them."
+  ],
+  [
+   "  (animal {0}: {1})",
+   "  (animal {0}: {1})"
+  ],
+  [
+   "  (en paralelo no fue posible: {0}; se generan uno por uno)",
+   "  (parallel generation was not possible: {0}; generating one by one)"
+  ],
+  [
+   "  (trayectoria de {0}: {1})",
+   "  (trajectory of {0}: {1})"
+  ],
+  [
+   "  [{0} s de proceso = {1} × la duración leída]",
+   "  [{0} s of processing = {1} × the duration read]"
+  ],
+  [
+   "  · {0}: {1} anchos de brazo",
+   "  · {0}: {1} arm widths"
+  ],
+  [
+   " ({0} copias duplicadas se omitirán)",
+   " ({0} duplicate copies will be skipped)"
+  ],
+  [
+   " · se muestran {0} ensayos (solo los marcados que se ven entran en los reportes) · {1}",
+   " · {0} trials shown (only the ticked ones that are visible go into the reports) · {1}"
+  ],
+  [
+   " · se muestran {0} pruebas (solo los marcados que se ven entran en los reportes) · {1}",
+   " · {0} tests shown (only the ticked ones that are visible go into the reports) · {1}"
+  ],
+  [
+   " · se muestran {0} · {1}",
+   " · showing {0} · {1}"
+  ],
+  [
+   " · {0} · un valor por animal",
+   " · {0} · one value per animal"
+  ],
+  [
+   "(animal {0}: {1})",
+   "(animal {0}: {1})"
+  ],
+  [
+   "(en paralelo no fue posible: {0}; se generan uno por uno)",
+   "(parallel generation was not possible: {0}; generating one by one)"
+  ],
+  [
+   "(trayectoria de {0}: {1})",
+   "(trajectory of {0}: {1})"
+  ],
+  [
+   "(vista en tiempo real no disponible: {0})",
+   "(real-time view not available: {0})"
+  ],
+  [
+   "({0} copias duplicadas se omitirán)",
+   "({0} duplicate copies will be skipped)"
+  ],
+  [
+   "({0} de {1})",
+   "({0} of {1})"
+  ],
+  [
+   "<font color=\"#B91C1C\">{0}</font>",
+   "<font color=\"#B91C1C\">{0}</font>"
+  ],
+  [
+   "<font name=\"{0}\">Figura {1}.{2}. {3}.</font> {4}",
+   "<font name=\"{0}\">Figure {1}.{2}. {3}.</font> {4}"
+  ],
+  [
+   "<font name=\"{0}\">Tabla {1}.{2}.</font> {3}",
+   "<font name=\"{0}\">Table {1}.{2}.</font> {3}"
+  ],
+  [
+   "<font name=\"{0}\">{1}.</font> {2}",
+   "<font name=\"{0}\">{1}.</font> {2}"
+  ],
+  [
+   "A. Instantánea (t = {0} s)",
+   "A. Snapshot (t = {0} s)"
+  ],
+  [
+   "A. Instantánea (t = {0} s; {1})",
+   "A. Snapshot (t = {0} s; {1})"
+  ],
+  [
+   "AAR: regreso al brazo alterno (%): {0} (n = animales).",
+   "AAR: alternate arm return (%): {0} (n = animals)."
+  ],
+  [
+   "ABRIL {0}",
+   "ABRIL {0}"
+  ],
+  [
+   "ABRIL {0} · laberinto en Y · cada celda = promedio de las pruebas del animal en esa combinación · resumen: {1}",
+   "ABRIL {0} · Y-maze · each cell = mean of the animal's tests in that combination · summary: {1}"
+  ],
+  [
+   "ABRIL · Detección y validación (laberinto en Y) — {0}",
+   "ABRIL · Detection and validation (Y-maze) — {0}"
+  ],
+  [
+   "ABRIL · Detectar aparatos y validar muestras — {0}",
+   "ABRIL · Detect apparatus and validate samples — {0}"
+  ],
+  [
+   "ABRIL · Predetección — {0}",
+   "ABRIL · Pre-detection — {0}"
+  ],
+  [
+   "ABRIL-YMaze {0} (ABRIL {1}) — {2}",
+   "ABRIL-YMaze {0} (ABRIL {1}) — {2}"
+  ],
+  [
+   "ABRIL-YMaze {0} — {1} · {2}",
+   "ABRIL-YMaze {0} — {1} · {2}"
+  ],
+  [
+   "ABRIL-YMaze · Detección y validación (laberinto en Y) — {0}",
+   "ABRIL-YMaze · Detection and validation (Y-maze) — {0}"
+  ],
+  [
+   "ABRIL-YMaze · Detección y validación — {0}",
+   "ABRIL-YMaze · Detection and validation — {0}"
+  ],
+  [
+   "ABRIL-YMaze · Detectar aparatos y validar muestras — {0}",
+   "ABRIL-YMaze · Detect apparatus and validate samples — {0}"
+  ],
+  [
+   "ABRIL-YMaze · Ejemplo · {0}",
+   "ABRIL-YMaze · Example · {0}"
+  ],
+  [
+   "ABRIL-YMaze · Predetección — {0}",
+   "ABRIL-YMaze · Pre-detection — {0}"
+  ],
+  [
+   "Ajuste del aparato: {0} ({1})   ·   mapa: {2}\nCentro: ({3}, {4}) px   ·   media-anchura de brazo: {5} px   ·   largo: {6} px\nContorno amarillo = aparato detectado; líneas de color = umbral de entrada aproximado de cada brazo (A, B, C).",
+   "Apparatus fit: {0} ({1})   ·   map: {2}\nCentre: ({3}, {4}) px   ·   arm half-width: {5} px   ·   length: {6} px\nYellow outline = detected apparatus; coloured lines = approximate entry threshold of each arm (A, B, C)."
+  ],
+  [
+   "Ajuste del aparato: {0} ({1}). Contorno amarillo = Y detectada; líneas de color = umbral de entrada de cada brazo (A, B, C).",
+   "Apparatus fit: {0} ({1}). Yellow outline = detected Y; coloured lines = entry threshold of each arm (A, B, C)."
+  ],
+  [
+   "Animal Behavior Real-time Intelligent Lab-tracker · versión {0}",
+   "Animal Behavior Real-time Intelligent Lab-tracker · version {0}"
+  ],
+  [
+   "Animal {0}",
+   "Animal {0}"
+  ],
+  [
+   "Animal {0} ({1} de {2})",
+   "Animal {0} ({1} of {2})"
+  ],
+  [
+   "Animal {0}: {1} prueba(s)",
+   "Animal {0}: {1} test(s)"
+  ],
+  [
+   "Animal {0}: {1} prueba(s) — error",
+   "Animal {0}: {1} test(s) — error"
+  ],
+  [
+   "Animal {0}: {1} prueba(s)…",
+   "Animal {0}: {1} test(s)…"
+  ],
+  [
+   "Animales terminados: {0} de {1} ({2} a la vez)",
+   "Animals finished: {0} of {1} ({2} at a time)"
+  ],
+  [
+   "Análisis detenido por el usuario. Videos sin analizar ({0}):",
+   "Analysis stopped by the user. Unanalysed videos ({0}):"
+  ],
+  [
+   "Análisis detenido por el usuario. Videos sin analizar ({0}): ",
+   "Analysis stopped by the user. Unanalysed videos ({0}): "
+  ],
+  [
+   "Análisis detenido por el usuario: {0} videos terminados se incluyen en el reporte; {1} quedaron sin analizar.",
+   "Analysis stopped by the user: {0} finished videos are included in the report; {1} were left unanalysed."
+  ],
+  [
+   "Aparato ajustado a mano. Cada brazo (zona de color) empieza al ras del lado del triángulo central; media-anchura del corredor {0} px, largo de los brazos {1} px.",
+   "Apparatus adjusted by hand. Each arm (coloured zone) starts flush with the side of the central triangle; corridor half-width {0} px, arm length {1} px."
+  ],
+  [
+   "Aparato copiado a {0} muestras.",
+   "Apparatus copied to {0} samples."
+  ],
+  [
+   "Aplicar a {0} muestras",
+   "Apply to {0} samples"
+  ],
+  [
+   "Atención: en {0} muestras la detección automática difiere bastante del aparato que se copiará (¿se movió la cámara o el laberinto?):\n{1}\nRevise esas muestras antes de validarlas.",
+   "Warning: in {0} samples the automatic detection differs considerably from the apparatus that will be copied (did the camera or the maze move?):\n{1}\nCheck those samples before validating them."
+  ],
+  [
+   "Brazo {0}",
+   "Arm {0}"
+  ],
+  [
+   "Cada animal aporta un solo valor por celda: el promedio de sus pruebas en esa combinación de variables. El resumen de cada grupo ({0}) se calcula con esos valores, de modo que n es el número de animales (Lazic, 2010). El informe es descriptivo: no aplica pruebas de hipótesis. Las medidas se definen en el glosario del Excel.",
+   "Each animal contributes a single value per cell: the mean of its tests in that combination of variables. The summary of each group ({0}) is computed from those values, so n is the number of animals (Lazic, 2010). The report is descriptive: it applies no hypothesis tests. The measures are defined in the glossary of the Excel file."
+  ],
+  [
+   "Cada video se mide en {0} tramos en paralelo ({1} núcleos disponibles).",
+   "Each video is measured in {0} parallel segments ({1} cores available)."
+  ],
+  [
+   "Cancelado. Los archivos que ya se habían generado se conservan en: {0}",
+   "Cancelled. The files already generated are kept in: {0}"
+  ],
+  [
+   "Centro ({0}, {1}) px · media-anchura del corredor {2} px · largo A {3}, B {4}, C {5} px · ángulos entre brazos {6}°",
+   "Centre ({0}, {1}) px · corridor half-width {2} px · length A {3}, B {4}, C {5} px · angles between arms {6}°"
+  ],
+  [
+   "Columna «{0}» eliminada de la sesión.",
+   "Column «{0}» deleted from the session."
+  ],
+  [
+   "Criterios de detección y medición idénticos a los de ABRIL {0}.",
+   "Detection and measurement criteria identical to those of ABRIL {0}."
+  ],
+  [
+   "DETENIDO: ratón no detectado en los primeros {0} s",
+   "STOPPED: mouse not detected in the first {0} s"
+  ],
+  [
+   "Datos del animal {0} tomados de la lista ({1}).",
+   "Data of animal {0} taken from the list ({1})."
+  ],
+  [
+   "Desarrollado por {0}",
+   "Developed by {0}"
+  ],
+  [
+   "Detectando aparatos: {0} pendientes ({1} procesos en paralelo)",
+   "Detecting apparatus: {0} pending ({1} processes in parallel)"
+  ],
+  [
+   "Distancia, velocidad, inmovilidad, habituación y forma de la trayectoria ({0}).",
+   "Distance, speed, immobility, habituation and trajectory shape ({0})."
+  ],
+  [
+   "ERROR en vista previa: {0}",
+   "ERROR in the preview: {0}"
+  ],
+  [
+   "El animal {0} no está en la lista de animales: capture sus datos a mano o agréguelo a la lista.",
+   "Animal {0} is not in the animal list: enter its data by hand or add it to the list."
+  ],
+  [
+   "Entradas y tiempo en cada brazo y en el centro ({0}; un valor por animal).",
+   "Entries and time in each arm and in the centre ({0}; one value per animal)."
+  ],
+  [
+   "Esta computadora tiene {0} núcleos para analizar: los que no ocupen los videos en paralelo se usan para medir cada video en tramos simultáneos (con 1 video a la vez, ese video usa todos).",
+   "This computer has {0} cores for the analysis: those not used by the parallel videos measure each video in simultaneous segments (with 1 video at a time, that video uses them all)."
+  ],
+  [
+   "Esta sesión es de otra prueba ({0}). ABRIL-YMaze solo abre sesiones de Laberinto en Y; use ABRIL completo para las demás pruebas.",
+   "This session belongs to another test ({0}). ABRIL-YMaze opens only Y-maze sessions; use the full ABRIL for the other tests."
+  ],
+  [
+   "Excel global: {0}",
+   "Global Excel: {0}"
+  ],
+  [
+   "FINAL: entradas={0}  alt={1}%",
+   "FINAL: entries={0}  alt={1}%"
+  ],
+  [
+   "Filtro activo: {0} ensayos marcados pero ocultos por el filtro no se incluyen.",
+   "Active filter: {0} trials that are ticked but hidden by the filter are not included."
+  ],
+  [
+   "Filtro activo: {0} pruebas marcados pero ocultos por el filtro no se incluyen.",
+   "Active filter: {0} tests that are ticked but hidden by the filter are not included."
+  ],
+  [
+   "Geometría {0}: centro=({1},{2}) hw={3} px, L={4} px, ajuste={5}",
+   "Geometry {0}: centre=({1},{2}) hw={3} px, L={4} px, fit={5}"
+  ],
+  [
+   "Geometría {0}: tomada de «Detección y validación» ({1} videos)",
+   "Geometry {0}: taken from «Detection and validation» ({1} videos)"
+  ],
+  [
+   "Gráfico {0} de {1}: {2}",
+   "Figure {0} of {1}: {2}"
+  ],
+  [
+   "Gráficos elegidos: {0}",
+   "Chosen figures: {0}"
+  ],
+  [
+   "Hay resultados guardados de {0} video(s) que ya no están en la sesión (se quitaron antes de que ABRIL borrara sus resultados):\n{1}\n\n¿Borrar esos resultados?\nSí = borrarlos · No = conservarlos · Cancelar = volver",
+   "There are saved results of {0} video(s) that are no longer in the session (they were removed before ABRIL deleted their results):\n{1}\n\nDelete those results?\nYes = delete them · No = keep them · Cancel = go back"
+  ],
+  [
+   "Humberto Martínez-Orozco · {0} · {1} videos",
+   "Humberto Martínez-Orozco · {0} · {1} videos"
+  ],
+  [
+   "Informe global · laberinto en Y · sesión {0}",
+   "Global report · Y-maze · session {0}"
+  ],
+  [
+   "Informe global: {0}",
+   "Global report: {0}"
+  ],
+  [
+   "Informe individual · animal {0}",
+   "Individual report · animal {0}"
+  ],
+  [
+   "Informe individual · animal {0} · laberinto en Y",
+   "Individual report · animal {0} · Y-maze"
+  ],
+  [
+   "Inmovilidad: velocidad &lt; {0} cm/s durante ≥ {1} s. Escala: brazo de {2} cm (centro de la Y → pared) medido en cada video. Valores por zona en la hoja Locomocion.",
+   "Immobility: speed &lt; {0} cm/s for ≥ {1} s. Scale: arm of {2} cm (centre of the Y → wall) measured in each video. Values by zone in the Locomocion sheet."
+  ],
+  [
+   "Inmovilidad: velocidad < {0} cm/s durante ≥ {1} s. Escala: brazo de {2} cm (centro de la Y → pared) medido en cada video. Valores por zona en la hoja Locomocion.",
+   "Immobility: speed < {0} cm/s for ≥ {1} s. Scale: arm of {2} cm (centre of the Y → wall) measured in each video. Values by zone in the Locomocion sheet."
+  ],
+  [
+   "La detección automática no pasó el control ({0}). Ajuste el aparato a mano o cópielo de otra muestra grabada con la misma cámara; si no, este video no se analizará.",
+   "The automatic detection did not pass the check ({0}). Adjust the apparatus by hand or copy it from another sample recorded with the same camera; otherwise this video will not be analysed."
+  ],
+  [
+   "Lab-tracker  ·  {0}",
+   "Lab-tracker  ·  {0}"
+  ],
+  [
+   "Levantamientos, asomadas a un brazo sin entrar, barridos de la cabeza, posturas estiradas y exploración con la nariz, estimados con los puntos del cuerpo ({0}).",
+   "Rearings, peeks into an arm without entering, head sweeps, stretched postures and nose exploration, estimated with the body points ({0})."
+  ],
+  [
+   "Levantamientos, asomadas a un brazo sin entrar, barridos de la cabeza, posturas estiradas y exploración con la nariz, estimados con los puntos del cuerpo ({0}). Estimación no validada: se infiere de la silueta vista desde arriba con umbrales heurísticos y no se ha comparado con un observador.",
+   "Rearings, peeks into an arm without entering, head sweeps, stretched postures and nose exploration, estimated with the body points ({0}). Unvalidated estimate: inferred from the silhouette seen from above with heuristic thresholds; it has not been compared with a human observer."
+  ],
+  [
+   "Leyendo trayectorias ({0} de {1})…",
+   "Reading trajectories ({0} of {1})…"
+  ],
+  [
+   "Lista con {0} animales. Se actualizaron {1} filas que ya tenían número ({2} datos).\n\nAl escribir o corregir el número de un animal, sus demás datos (sexo, cepa, genotipo, tratamiento…) se toman de la lista. Día y ensayo siguen siendo de cada video. Si corrige y guarda el Excel de la lista, ABRIL detecta el cambio y actualiza la tabla sola.",
+   "List with {0} animals. {1} rows that already had a number were updated ({2} fields).\n\nWhen you type or correct an animal number, its other data (sex, strain, genotype, treatment…) are taken from the list. Day and trial remain specific to each video. If you correct and save the list's Excel file, ABRIL detects the change and updates the table by itself."
+  ],
+  [
+   "Lista con {0} animales. Se actualizaron {1} filas que ya tenían número ({2} datos).\n\nAl escribir o corregir el número de un animal, sus demás datos (sexo, cepa, genotipo, tratamiento…) se toman de la lista. Si corrige y guarda el Excel de la lista, ABRIL-YMaze detecta el cambio y actualiza la tabla sola.",
+   "List with {0} animals. {1} rows that already had a number were updated ({2} fields).\n\nWhen you type or correct an animal number, its other data (sex, strain, genotype, treatment…) are taken from the list. If you correct and save the list's Excel file, ABRIL-YMaze detects the change and updates the table by itself."
+  ],
+  [
+   "Lista de animales actualizada ({0}): {1} animales; {2} filas cambiaron ({3} datos).",
+   "Animal list updated ({0}): {1} animals; {2} rows changed ({3} fields)."
+  ],
+  [
+   "Listo: datos de {0} videos guardados. Los reportes se generan en la pestaña «Reportes».",
+   "Done: data of {0} videos saved. The reports are generated in the «Reports» tab."
+  ],
+  [
+   "Listo: {0}",
+   "Done: {0}"
+  ],
+  [
+   "Media y dispersión ({0}) de un valor por animal en cada minuto de la prueba.",
+   "Mean and spread ({0}) of one value per animal in each minute of the test."
+  ],
+  [
+   "Medidas elegidas en «Valores», organizadas como la tabla dinámica ({0}; un punto por animal). Línea discontinua en el % de alternancia: azar (2/9 = 22.2 %); en el IACG: 0.",
+   "Measures chosen in «Values», laid out as in the pivot table ({0}; one point per animal). Dashed line in the % alternation: chance (2/9 = 22.2 %); in the IACG: 0."
+  ],
+  [
+   "Mes de tratamiento {0}",
+   "Treatment month {0}"
+  ],
+  [
+   "Mes {0}",
+   "Month {0}"
+  ],
+  [
+   "Muestra {0} de {1}",
+   "Sample {0} of {1}"
+  ],
+  [
+   "Módulo de laberinto en Y de ABRIL {0}, congelado como programa independiente.",
+   "Y-maze module of ABRIL {0}, frozen as a standalone program."
+  ],
+  [
+   "No existe {0}",
+   "{0} does not exist"
+  ],
+  [
+   "No se analizó el video {0}/{1}: {2}",
+   "Video {0}/{1} was not analysed: {2}"
+  ],
+  [
+   "No se pudieron generar las secciones de análisis: {0}",
+   "The analysis sections could not be generated: {0}"
+  ],
+  [
+   "No se pudo abrir la sesión:\n{0}",
+   "The session could not be opened:\n{0}"
+  ],
+  [
+   "No se pudo abrir:\n{0}\n\n{1}",
+   "Could not open:\n{0}\n\n{1}"
+  ],
+  [
+   "No se pudo actualizar el Excel: {0}",
+   "The Excel file could not be updated: {0}"
+  ],
+  [
+   "No se pudo detectar el aparato: {0}",
+   "The apparatus could not be detected: {0}"
+  ],
+  [
+   "No se pudo leer el video para el ajuste manual:\n{0}",
+   "The video could not be read for the manual adjustment:\n{0}"
+  ],
+  [
+   "No se pudo leer la lista:\n{0}",
+   "The list could not be read:\n{0}"
+  ],
+  [
+   "Omitido (misma prueba que {0}): {1}",
+   "Skipped (same test as {0}): {1}"
+  ],
+  [
+   "Organización según la tabla dinámica: grupos = {0}; columnas = {1}.",
+   "Layout according to the pivot table: groups = {0}; columns = {1}."
+  ],
+  [
+   "Prueba {0} de {1}",
+   "Test {0} of {1}"
+  ],
+  [
+   "Puntos del cuerpo. En cada fotograma se reconocen la nariz, la cabeza, el centro del cuerpo, la base y la punta de la cola a partir de la silueta del ratón; con ellos se miden el % del cuerpo dentro de cada brazo, los levantamientos, las asomadas sin entrar, los barridos de la cabeza y las posturas estiradas. Locomoción: trayectoria suavizada {0} s; inmovilidad = velocidad &lt; {1} cm/s durante ≥ {2} s; escala calibrada en cada video con el largo del brazo ({3} cm).",
+   "Body points. In each frame the nose, head, body centre, tail base and tail tip are recognised from the mouse's silhouette; with them the % of the body inside each arm, rearings, peeks without entering, head sweeps and stretched postures are measured. Locomotion: trajectory smoothed {0} s; immobility = speed &lt; {1} cm/s for ≥ {2} s; scale calibrated in each video from the arm length ({3} cm)."
+  ],
+  [
+   "Puntos del cuerpo. En cada fotograma se reconocen la nariz, la cabeza, el centro del cuerpo, la base y la punta de la cola a partir de la silueta del ratón; con ellos se miden el % del cuerpo dentro de cada brazo, los levantamientos, las asomadas sin entrar, los barridos de la cabeza y las posturas estiradas. Locomoción: trayectoria suavizada {0} s; inmovilidad = velocidad < {1} cm/s durante ≥ {2} s; escala calibrada en cada video con el largo del brazo ({3} cm).",
+   "Body points. In each frame the nose, head, body centre, tail base and tail tip are recognised from the mouse's silhouette; with them the % of the body inside each arm, rearings, peeks without entering, head sweeps and stretched postures are measured. Locomotion: trajectory smoothed {0} s; immobility = speed < {1} cm/s for ≥ {2} s; scale calibrated in each video from the arm length ({3} cm)."
+  ],
+  [
+   "Página {0} de {1}",
+   "Page {0} of {1}"
+  ],
+  [
+   "Reporte global de {0} ensayos…",
+   "Global report of {0} trials…"
+  ],
+  [
+   "Reporte global de {0} pruebas…",
+   "Global report of {0} tests…"
+  ],
+  [
+   "Reportes  ›  {0}",
+   "Reports  ›  {0}"
+  ],
+  [
+   "Reportes de {0} animales en {1} procesos simultáneos…",
+   "Reports of {0} animals in {1} simultaneous processes…"
+  ],
+  [
+   "Reportes individuales de {0} animales…",
+   "Individual reports of {0} animals…"
+  ],
+  [
+   "Revisión del aparato en {0} videos…",
+   "Checking the apparatus in {0} videos…"
+  ],
+  [
+   "Revisión del aparato: {0} de {1} videos con Y completa y homogénea.",
+   "Apparatus check: {0} of {1} videos with a complete, even Y."
+  ],
+  [
+   "Revisión del aparato: {0} de {1} videos con Y completa y homogénea.\n\n",
+   "Apparatus check: {0} of {1} videos with a complete, even Y.\n\n"
+  ],
+  [
+   "Revisión: {0} de {1} videos listos",
+   "Review: {0} of {1} videos ready"
+  ],
+  [
+   "SAR: regreso al mismo brazo (%): {0} (n = animales).",
+   "SAR: same arm return (%): {0} (n = animals)."
+  ],
+  [
+   "Secuencias de entradas · una fila por prueba ({0} pruebas), ordenadas por grupo",
+   "Entry sequences · one row per test ({0} tests), ordered by group"
+  ],
+  [
+   "Terminado: {0} videos con datos",
+   "Finished: {0} videos with data"
+  ],
+  [
+   "Terminado: {0} videos en el Excel",
+   "Finished: {0} videos in the Excel file"
+  ],
+  [
+   "Tracking por sustracción de fondo (mediana) y detección del objeto oscuro de mayor área dentro de la plantilla en Y ajustada automáticamente. Inicio: 0.5 s después de que la mano sale del laberinto. Entrada: centroide a más de {0}·hw + {1}·√área del ratón desde el centro sobre el eje del brazo (cuerpo completo sin la cola dentro, ≈ cuatro patas); salida: &lt; {2}·√área. % alternancia = tripletas ABC distintas / (entradas − 2) × 100.",
+   "Tracking by background subtraction (median) and detection of the largest dark object inside the automatically fitted Y template. Start: 0.5 s after the hand leaves the maze. Entry: centroid more than {0}·hw + {1}·√mouse area from the centre along the arm axis (whole body without the tail inside, ≈ four paws); exit: &lt; {2}·√area. % alternation = distinct ABC triplets / (entries − 2) × 100."
+  ],
+  [
+   "Tracking por sustracción de fondo (mediana) y detección del objeto oscuro de mayor área dentro de la plantilla en Y ajustada automáticamente. Inicio: 0.5 s después de que la mano sale del laberinto. Entrada: centroide a más de {0}·hw + {1}·√área del ratón desde el centro sobre el eje del brazo (cuerpo completo sin la cola dentro, ≈ cuatro patas); salida: < {2}·√área. % alternancia = tripletas ABC distintas / (entradas − 2) × 100.",
+   "Tracking by background subtraction (median) and detection of the largest dark object inside the automatically fitted Y template. Start: 0.5 s after the hand leaves the maze. Entry: centroid more than {0}·hw + {1}·√mouse area from the centre along the arm axis (whole body without the tail inside, ≈ four paws); exit: < {2}·√area. % alternation = distinct ABC triplets / (entries − 2) × 100."
+  ],
+  [
+   "Una entrada se cuenta cuando al menos {0} % del cuerpo del ratón (sin la cola) está dentro del brazo; la salida, cuando queda menos de {1} %.",
+   "An entry is counted when at least {0} % of the mouse's body (without the tail) is inside the arm; the exit, when less than {1} % remains."
+  ],
+  [
+   "Una entrada se cuenta cuando el cuerpo completo del ratón (sin la cola) está dentro del brazo: el centroide pasa la boca del brazo más {0}·b (b = raíz del área del ratón en ese video). Este umbral se calibró contra el conteo manual de referencia; en ese momento la mediana del cuerpo dentro del brazo es 100 % (180 entradas de 7 videos), es decir, el criterio clásico de las cuatro patas dentro del brazo (Kraeuter et al., 2019; Prieur y Jadavji, 2019). La salida se cuenta cuando el ratón regresa al centro.",
+   "An entry is counted when the mouse's whole body (without the tail) is inside the arm: the centroid passes the arm mouth plus {0}·b (b = square root of the mouse area in that video). This threshold was calibrated against the reference manual count; at that moment the median of the body inside the arm is 100 % (180 entries from 7 videos), i.e. the classic four-paws-inside-the-arm criterion (Kraeuter et al., 2019; Prieur and Jadavji, 2019). The exit is counted when the mouse returns to the centre."
+  ],
+  [
+   "Velocidad &lt; {0} cm/s durante ≥ {1} s (trayectoria suavizada {2} s).",
+   "Speed &lt; {0} cm/s for ≥ {1} s (trajectory smoothed {2} s)."
+  ],
+  [
+   "Velocidad < {0} cm/s durante ≥ {1} s (trayectoria suavizada {2} s).",
+   "Speed < {0} cm/s for ≥ {1} s (trajectory smoothed {2} s)."
+  ],
+  [
+   "Video omitido por ser copia de la misma prueba: {0}/{1} (se analizó {2})",
+   "Video skipped because it is a copy of the same test: {0}/{1} ({2} was analysed)"
+  ],
+  [
+   "Y completa y homogénea (ajuste {0}). Cada brazo (zona de color) empieza al ras del lado del triángulo central. Media-anchura del corredor {1} px; largo de los brazos {2} px.",
+   "Complete, even Y (fit {0}). Each arm (coloured zone) starts flush with the side of the central triangle. Corridor half-width {1} px; arm length {2} px."
+  ],
+  [
+   "Y por animal, una barra o panel por prueba: {0}",
+   "And per animal, one bar or panel per test: {0}"
+  ],
+  [
+   "Y reubicada; {0}% de detecciones fuera",
+   "Y relocated; {0}% of detections outside"
+  ],
+  [
+   "[{0} s de proceso = {1} × la duración leída]",
+   "[{0} s of processing = {1} × the duration read]"
+  ],
+  [
+   "[{0}/{1}] {2}  entradas={3}  alt={4}%{5}  {6}",
+   "[{0}/{1}] {2}  entries={3}  alt={4}%{5}  {6}"
+  ],
+  [
+   "ajuste de la Y bajo ({0})",
+   "low Y fit ({0})"
+  ],
+  [
+   "ancho de brazo atípico vs. carpeta ({0} vs {1} px)",
+   "atypical arm width vs folder ({0} vs {1} px)"
+  ],
+  [
+   "ancho de los brazos no coincide con la Y ajustada ({0} vs {1} px)",
+   "arm width does not match the fitted Y ({0} vs {1} px)"
+  ],
+  [
+   "animal {0} repetido ({1})",
+   "animal {0} repeated ({1})"
+  ],
+  [
+   "animal {0} repetido el {1} ({2} y {3})",
+   "animal {0} repeated on {1} ({2} and {3})"
+  ],
+  [
+   "aparato corregido con el rastreo del ratón ({0})",
+   "apparatus corrected with the mouse tracking ({0})"
+  ],
+  [
+   "brazo {0} alargado; {1}% de detecciones fuera",
+   "arm {0} lengthened; {1}% of detections outside"
+  ],
+  [
+   "brazo {0} casi fuera del cuadro",
+   "arm {0} almost outside the frame"
+  ],
+  [
+   "brazos de ancho desigual ({0} px)",
+   "arms of unequal width ({0} px)"
+  ],
+  [
+   "cuerpo en {0}: {1} %",
+   "body in {0}: {1} %"
+  ],
+  [
+   "cuerpo en {0}: {1}%",
+   "body in {0}: {1}%"
+  ],
+  [
+   "el aserrín del brazo {0} continúa más allá del largo detectado",
+   "the bedding of arm {0} continues beyond the detected length"
+  ],
+  [
+   "el ratón fue retirado a los {0} s de prueba: se analizó hasta ese momento",
+   "the mouse was removed at {0} s of the test: analysed up to that moment"
+  ],
+  [
+   "el ratón se detectó fuera del aparato configurado en {0}% de las muestras: revisar configuración del aparato",
+   "the mouse was detected outside the configured apparatus in {0}% of the samples: check the apparatus settings"
+  ],
+  [
+   "escala px/cm atípica ({0}): revisar calibración",
+   "atypical px/cm scale ({0}): check the calibration"
+  ],
+  [
+   "mes {0!}",
+   "month {0}"
+  ],
+  [
+   "no se calcularon los puntos del cuerpo ({0})",
+   "the body points were not computed ({0})"
+  ],
+  [
+   "no se pudo leer el video ({0})",
+   "the video could not be read ({0})"
+  ],
+  [
+   "número de animal repetido en esta muestra: {0}",
+   "animal number repeated in this sample: {0}"
+  ],
+  [
+   "pct_cuerpo_{0}",
+   "pct_body_{0}"
+  ],
+  [
+   "pocas entradas ({0}): baja exploración, % de alternancia poco confiable",
+   "few entries ({0}): low exploration, unreliable % alternation"
+  ],
+  [
+   "prueba {0} de {1}",
+   "test {0} of {1}"
+  ],
+  [
+   "px/cm calculada en cada video con el largo del brazo ({0} cm del centro de la Y a la pared del extremo). Si los extremos de los brazos quedan fuera del video, o el largo no es coherente con el ancho, se usa el ancho del corredor de aserrín (≈ {1} cm; precisión aprox. ±7%).",
+   "px/cm computed in each video from the arm length ({0} cm from the centre of the Y to the end wall). If the arm ends fall outside the video, or the length is not consistent with the width, the width of the bedding corridor is used (≈ {1} cm; precision approx. ±7%)."
+  ],
+  [
+   "ratón no detectado en los primeros {0} s del video: análisis de este video detenido",
+   "mouse not detected in the first {0} s of the video: analysis of this video stopped"
+  ],
+  [
+   "tamaño del ratón atípico ({0} hw²): revisar detección",
+   "atypical mouse size ({0} hw²): check the detection"
+  ],
+  [
+   "video más corto que {0} s",
+   "video shorter than {0} s"
+  ],
+  [
+   "{0!}  Gráficos disponibles y ejemplos  (global: {1!} · individuales: {2!})",
+   "{0}  Figures available and examples  (global: {1} · individual: {2})"
+  ],
+  [
+   "{0}\nAnimal {1} · {2}{3}",
+   "{0}\nAnimal {1} · {2}{3}"
+  ],
+  [
+   "{0} % de los fotogramas",
+   "{0} % of the frames"
+  ],
+  [
+   "{0} (n = pruebas)",
+   "{0} (n = tests)"
+  ],
+  [
+   "{0} animales en la lista ({1}): escriba el número del animal y se llenan sus demás datos",
+   "{0} animals in the list ({1}): type the animal number and its other data are filled in"
+  ],
+  [
+   "{0} animales · {1} ensayos analizados · marcados: {2} ensayos de {3} animales",
+   "{0} animals · {1} trials analysed · ticked: {2} trials of {3} animals"
+  ],
+  [
+   "{0} animales · {1} ensayos analizados{2}",
+   "{0} animals · {1} trials analysed{2}"
+  ],
+  [
+   "{0} animales · {1} pruebas analizadas · marcados: {2} pruebas de {3} animales",
+   "{0} animals · {1} tests analysed · ticked: {2} tests of {3} animals"
+  ],
+  [
+   "{0} animales · {1} pruebas analizadas{2}",
+   "{0} animals · {1} tests analysed{2}"
+  ],
+  [
+   "{0} de {1}",
+   "{0} of {1}"
+  ],
+  [
+   "{0} de {1} muestras no se han validado (número de animal, cepa, genotipo, tratamiento, fecha de inicio del tratamiento).\n\nSí = validarlas ahora · No = analizar de todos modos · Cancelar = volver",
+   "{0} of {1} samples have not been validated (animal number, strain, genotype, treatment, treatment start date).\n\nYes = validate them now · No = analyse anyway · Cancel = go back"
+  ],
+  [
+   "{0} de {1} muestras validadas · {2} marcadas",
+   "{0} of {1} samples validated · {2} ticked"
+  ],
+  [
+   "{0} de {1} muestras validadas{2}",
+   "{0} of {1} samples validated{2}"
+  ],
+  [
+   "{0} de {1} videos",
+   "{0} of {1} videos"
+  ],
+  [
+   "{0} de {1} videos listos para analizar; {2} por revisar. Hojas: {3}",
+   "{0} of {1} videos ready to analyse; {2} to check. Sheets: {3}"
+  ],
+  [
+   "{0} de {1} videos tienen una Y completa y homogénea.\n{2} no se analizarán (marcados en rojo).\n\n¿Abrir la carpeta con las hojas de revisión?",
+   "{0} of {1} videos have a complete, even Y.\n{2} will not be analysed (marked in red).\n\nOpen the folder with the review sheets?"
+  ],
+  [
+   "{0} ensayos no tienen su serie guardada: se incluyen en tablas, pero sin figuras.",
+   "{0} trials have no saved series: they are included in tables, but without figures."
+  ],
+  [
+   "{0} muestras marcadas como sin validar.",
+   "{0} samples marked as not validated."
+  ],
+  [
+   "{0} muestras validadas.",
+   "{0} samples validated."
+  ],
+  [
+   "{0} pruebas no tienen su serie guardada: se incluyen en tablas, pero sin figuras.",
+   "{0} tests have no saved series: they are included in tables, but without figures."
+  ],
+  [
+   "{0} renglón(es) incompletos en resultados.jsonl se ignoraron.",
+   "{0} incomplete row(s) in resultados.jsonl were ignored."
+  ],
+  [
+   "{0} videos  ·  {1} validados  ·  {2} analizados{3}",
+   "{0} videos  ·  {1} validated  ·  {2} analysed{3}"
+  ],
+  [
+   "{0} videos en la sesión · {1} validados (✔) · {2} analizados (A) · doble clic = validar esa muestra",
+   "{0} videos in the session · {1} validated (✔) · {2} analysed (A) · double-click = validate that sample"
+  ],
+  [
+   "{0} videos encontrados; se procesarán {1} con {2} procesos.",
+   "{0} videos found; {1} will be processed with {2} processes."
+  ],
+  [
+   "{0} videos que se detuvieron en un análisis anterior se vuelven a analizar:",
+   "{0} videos that stopped in an earlier analysis are analysed again:"
+  ],
+  [
+   "{0} videos que se detuvieron en un análisis anterior se vuelven a analizar: ",
+   "{0} videos that stopped in an earlier analysis are analysed again: "
+  ],
+  [
+   "{0} videos terminados encontrados; generando el Excel…",
+   "{0} finished videos found; generating the Excel file…"
+  ],
+  [
+   "{0} videos usan el aparato ya detectado en «Detección y validación» (no se vuelve a detectar).",
+   "{0} videos use the apparatus already detected in «Detection and validation» (it is not detected again)."
+  ],
+  [
+   "{0} · % de animales (n = pruebas)",
+   "{0} · % of animals (n = tests)"
+  ],
+  [
+   "{0} · media ± DE · un valor por animal",
+   "{0} · mean ± SD · one value per animal"
+  ],
+  [
+   "{0} · media ± EE · un valor por animal",
+   "{0} · mean ± SEM · one value per animal"
+  ],
+  [
+   "{0} · mediana · un valor por animal",
+   "{0} · median · one value per animal"
+  ],
+  [
+   "{0}. Prueba {1} de {2}",
+   "{0}. Test {1} of {2}"
+  ],
+  [
+   "{0}: el aparato no se detectó bien (ajústelo a mano o cópielo de otra muestra)",
+   "{0}: the apparatus was not detected well (adjust it by hand or copy it from another sample)"
+  ],
+  [
+   "{0}: falta el número de animal",
+   "{0}: the animal number is missing"
+  ],
+  [
+   "{0}: la fecha debe ser DD-MM-AAAA",
+   "{0}: the date must be DD-MM-YYYY"
+  ],
+  [
+   "{0}: {1} (n = animales).",
+   "{0}: {1} (n = animals)."
+  ],
+  [
+   "~ {0}   ({1} de {2})",
+   " {0}   ({1} of {2})"
+  ],
+  [
+   "~Animal {0} ({1} de {2}) · {3}",
+   "Animal {0} ({1} of {2}) · {3}"
+  ],
+  [
+   "~Autor: {0}",
+   "Author: {0}"
+  ],
+  [
+   "~Entradas. {0}",
+   "Entries. {0}"
+  ],
+  [
+   "~{0!}. {1!} ({2!}): {3}",
+   "{0}. {1} ({2}): {3}"
+  ],
+  [
+   "~{0!}. {1!} · {2!}: {3}",
+   "{0}. {1} · {2}: {3}"
+  ],
+  [
+   "~{0} (módulo de laberinto en Y de ABRIL {1})",
+   "{0} (Y-maze module of ABRIL {1})"
+  ],
+  [
+   "~{0} · DE",
+   "{0} · SD"
+  ],
+  [
+   "~{0} · EE",
+   "{0} · SEM"
+  ],
+  [
+   "~{0} · Laberinto en Y — alternancia espontánea",
+   "{0} · Y-maze — spontaneous alternation"
+  ],
+  [
+   "~{0} · Media",
+   "{0} · Mean"
+  ],
+  [
+   "~{0} · Mediana",
+   "{0} · Median"
+  ],
+  [
+   "~{0} · RIC",
+   "{0} · IQR"
+  ],
+  [
+   "~{0} · análisis generado el {1}",
+   "{0} · analysis generated on {1}"
+  ],
+  [
+   "~{0} · laberinto en Y · cada celda = promedio de las pruebas del animal en esa combinación · resumen: {1}",
+   "{0} · Y-maze · each cell = mean of the animal's tests in that combination · summary: {1}"
+  ],
+  [
+   "~{0} · laberinto en Y · {1}",
+   "{0} · Y-maze · {1}"
+  ],
+  [
+   "~{0} · una barra por prueba del animal",
+   "{0} · one bar per test of the animal"
+  ],
+  [
+   "· se muestran {0} ensayos (solo los marcados que se ven entran en los reportes) · {1}",
+   "· {0} trials shown (only the ticked ones that are visible go into the reports) · {1}"
+  ],
+  [
+   "· se muestran {0} pruebas (solo los marcados que se ven entran en los reportes) · {1}",
+   "· {0} tests shown (only the ticked ones that are visible go into the reports) · {1}"
+  ],
+  [
+   "· se muestran {0} · {1}",
+   "· showing {0} · {1}"
+  ],
+  [
+   "· {0} · un valor por animal",
+   "· {0} · one value per animal"
+  ],
+  [
+   "· {0}: {1} anchos de brazo",
+   "· {0}: {1} arm widths"
+  ],
+  [
+   "¿Ajustar el aparato de «{0}» a {1} muestras marcadas?\n\nSe usarán el mismo centro, dirección, largo y ancho de los brazos (misma cámara y misma posición del laberinto).{2}",
+   "Apply the apparatus of «{0}» to {1} ticked samples?\n\nThe same centre, direction, arm length and width will be used (same camera and same maze position).{2}"
+  ],
+  [
+   "¿Eliminar la columna «{0}» y sus valores ({1} muestras con dato) de toda la sesión?\n\nEsta acción no se puede deshacer.",
+   "Delete the column «{0}» and its values ({1} samples with data) from the whole session?\n\nThis cannot be undone."
+  ],
+  [
+   "¿Marcar {0} muestra(s) como sin validar?\n\nSus datos (animal, genotipo, tratamiento…) y el aparato se conservan; solo dejan de contar como validadas.",
+   "Mark {0} sample(s) as not validated?\n\nTheir data (animal, genotype, treatment…) and the apparatus are kept; they only stop counting as validated."
+  ],
+  [
+   "¿Quitar {0} video(s) de la sesión?\nTambién se borran sus resultados guardados (datos del análisis y detección del aparato); el video original no se toca.",
+   "Remove {0} video(s) from the session?\nTheir saved results (analysis data and apparatus detection) are also deleted; the original video is not touched."
+  ],
+  [
+   "¿Quitar «{0}» de todas las muestras de la sesión?",
+   "Remove «{0}» from all the samples of the session?"
+  ],
+  [
+   "Índice de {0}",
+   "{0} index"
+  ],
+  [
+   "≥ {0} % del cuerpo sin la cola",
+   "≥ {0} % of the body without the tail"
+  ],
+  [
+   "▶ {0}  · en vivo (preliminar)",
+   "▶ {0}  · live (preliminary)"
+  ],
+  [
+   "▶ {0}  · preparando…",
+   "▶ {0}  · preparing…"
+  ]
+ ]
+}
